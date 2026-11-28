@@ -1478,6 +1478,27 @@
         "Thinking in Bets. Annie Duke.",
         "Better Testing, Worse Quality?. Elisabeth Hendrickson."
       ]
+    },
+    {
+      "slug": "077-developer-productivity",
+      "n": 77,
+      "title": "Developer Productivity",
+      "date": "2026-11-27",
+      "summary": "Measuring productivity has always been a difficult undertaking, one that some say is actually insurmountable. Team dynamics, perverse incentives, and ill-conceived measurements all confound the problem. What should we measure? In this episode, your hosts discuss the problems of measuring effort and outputs and advocate for measuring outcomes and business impact. We cover why productivity is so hard to measure, some terrible measurements we've seen in the past, and why people want to measure it in the first place.",
+      "themes": [
+        "Delivery metrics and productivity",
+        "Company culture and incentives",
+        "Leadership and delegation",
+        "Systems thinking",
+        "Effective teams",
+        "AI and LLM-assisted coding"
+      ],
+      "references": [
+        "Output vs Outcome vs Impact. Jeff Patton.",
+        "Measuring developer productivity? A response to McKinsey. Kent Beck and Gergely Orosz.",
+        "Drive. Daniel H. Pink.",
+        "The Theory of Moral Sentiments. Adam Smith."
+      ]
     }
   ],
   "passages": [
@@ -41854,6 +41875,492 @@
       "00:38:48",
       "Allan Stewart",
       "Well, thank you so much for joining us and for writing this book, because I have found it immensely helpful. It's definitely one that I will be recommending to people. Thank you so much. So if any of our listeners out there have not heard about Signals and Levers, go pick up a copy. It is excellent."
+    ],
+    [
+      76,
+      "00:00:16",
+      "Allan Stewart",
+      "Welcome to the Crafting Code Podcast, where we discuss the importance of doing the right thing at the right time with the right tools. I'm Allan Stewart, a software architect, and And lately, I've been thinking about how thoughts and intent affect spren and Shards in the Cosmere."
+    ],
+    [
+      76,
+      "00:00:31",
+      "Dave Adsit",
+      "I'm Dave Adsit, an engineering leader. And recently, I've been thinking about the challenges of effectively communicating verbally information that has a visual component, like a character sheet. Our topic for this episode is developer productivity."
+    ],
+    [
+      76,
+      "00:00:46",
+      "Allan Stewart",
+      "And I think we have to start this discussion with an admission that measuring productivity has always been hard, not just for developers, but for anything, pretty much."
+    ],
+    [
+      76,
+      "00:00:57",
+      "Dave Adsit",
+      "Yeah. I mean, this concept of measuring productivity so that we can improve it goes back all the way to Taylor and Taylorism, which, you know, there was a philosophy that basically treated people as machines that were separate from the managers who knew how those machines should operate and what they should do. Taylorism had this concept of getting the size of shovel right so that people could do the exact right motion to move dirt or coal or whatever it is they were scooping, because they were trying to optimize productivity. And this was in the, I believe the early 1900s or the late 1800s. I should probably know more about Taylorism, I guess."
+    ],
+    [
+      76,
+      "00:01:39",
+      "Allan Stewart",
+      "But in any case, along came thought work. In the Taylor era, most of the work and most of the thinking about it was around physical acts that needed to be done. Yeah. But eventually we started coming up with value that people could bring that was related to the thoughts that they had, like their ability wasn't based on, you know, how strong they were in, in scooping up that shovel or, or, or that shovel load of coal or how fast that they did it. But it was, it was something else about what they were contributing, thoughts that affected value."
+    ],
+    [
+      76,
+      "00:02:21",
+      "Dave Adsit",
+      "Yeah. Yeah. You could no longer count the amount of mass moved or widgets created or whatever and say, \"well, that's how productive you are.\" So in software development, we've tried so many different things, right? We've, we've all heard the stories of measuring lines of code produced. Heaven forbid we get measured on how much time we spend in meetings or how many hours a day we sit in our chair."
+    ],
+    [
+      76,
+      "00:02:53",
+      "Allan Stewart",
+      "Yeah. So it makes it really difficult. What are we supposed to measure? Is it those things? Is it something else? What do we measure for thought work generally? But software development definitely falls into that space. And so that kind of brings us to this idea of measuring. And one of the things that immediately popped out for us is that as soon as you start measuring things, it starts changing. It's kind of like quantum mechanics. As soon as we start looking at something, it changes the landscape of what we're looking at. And the first effect that we want to talk about with this was the Hawthorne effect. So this is the phenomenon where people modify their behavior because they know they're being watched."
+    ],
+    [
+      76,
+      "00:02:53",
+      "Allan Stewart",
+      "Because they think that you are watching them, judging them, you know, trying to measure whether they are good or not, then they improve their performance themselves because they really focus and buckle down and maybe burn out if you watch them too long."
+    ],
+    [
+      76,
+      "00:04:05",
+      "Dave Adsit",
+      "And if I remember, if I remember correctly, they tried things like, \"we're going to increase the amount of light in the work area,\" and productivity went up. And they're like, \"okay, now we're going to decrease the amount of light in the area because light is expensive to produce. And let's see if we can get the same productivity with less light,\" and they decreased the light and productivity went up even more. And then they started to step back and say, \"oh my gosh, we're the problem.\" You can't know both the position and the velocity at the same time. Everything we do is impacting the workers we're trying to measure, which leads naturally to this idea that what you measure is going to get gamed. And whatever incentives you create are going to get gamed. That's Goodhart's law, right?"
+    ],
+    [
+      76,
+      "00:04:05",
+      "Dave Adsit",
+      "That when a measure becomes a target, it ceases to be a good measure. So if you're measuring some kind of thing, you better hope that what you're measuring is what you, the behavior you want, because you're going to get more of it."
+    ],
+    [
+      76,
+      "00:05:05",
+      "Allan Stewart",
+      "Right. It is the classic Dilbert cartoon where, when told that they were going to get extra bonuses for fixing bugs and the number of bugs that they fixed, Wally says that he's going to code himself up a minivan this afternoon. That's right. Because people will game the system."
+    ],
+    [
+      76,
+      "00:05:23",
+      "Dave Adsit",
+      "It's easy to both create, identify and resolve bugs."
+    ],
+    [
+      76,
+      "00:05:27",
+      "Allan Stewart",
+      "Yeah. Especially if you're the one who intentionally created the bug, it's a lot easier to find them and fix them for some reason."
+    ],
+    [
+      76,
+      "00:05:34",
+      "Dave Adsit",
+      "It's a multi-step process, but you introduce the bug, you identify the bug, you resolve the bug, you take your bonus from having resolved the bug. So what that means is that if you're building a system, some kind of socio-technical system with people who think in it, you need to set targets or metrics that you know will be gamed. And when they are, you get the behavior you want. So one example I like is if you count the number of commits or the number of releases, you get smaller, more frequent commits and smaller, more frequent releases. Both of which are things that I desire from software development systems that I am managing. I want people to, I don't want people to work in really big batches because big batches are risky. I want to work in very small, very frequent batches."
+    ],
+    [
+      76,
+      "00:05:34",
+      "Dave Adsit",
+      "So start counting things like that. And then when people inevitably game it, you get the behavior you wanted anyway."
+    ],
+    [
+      76,
+      "00:06:34",
+      "Allan Stewart",
+      "And if this starts to sound familiar, it's likely because people have been talking a lot in the industry for the last few years about DORA metrics, right? This came out of the whole DevOps revolution studies that Gene Kim and others did to figure out what makes productive software development. And they identified some things like release cadence or, you know, me time between failures. And they investigated a whole bunch of different things to see what worked. But one of the confounding aspects that they discovered was that it was hard to measure this stuff individually. Right. Because what seems to matter most tended to end up at a team level."
+    ],
+    [
+      76,
+      "00:07:24",
+      "Dave Adsit",
+      "Or even a larger level, the whole organization. Right? I don't know. I don't know what your meantime between failures is. I don't know what my meantime between failures is. All I know is that sometimes we release code and it fails and we have to roll it back. This may be an apocryphal story, but I have read or at least heard that the same applies to laying hens, you know, the produce eggs for our kitchen counters, I guess, in the US, for our kitchen refrigerators. I keep chickens, and the productivity of the flock or the group of hens depends on all of them because they interact with each other. If, you know, one hen gets broody, they will lay fewer eggs. If one hen starts getting pecked on or attacked by the whole group, they will all lay fewer eggs."
+    ],
+    [
+      76,
+      "00:07:24",
+      "Dave Adsit",
+      "There's a whole bunch of things that effect, the group of chickens. And I've read that chicken farmers that operate at massive scale don't measure individual hens. They put them in little groups and they measure the productivity of the groups. And it's easy to count eggs, right? That's a lot easier than counting the productivity of software developers. So many eggs, so much feed went in and so many eggs came out, and they will use those groups of hens as the building block of building a more and more productive egg factory."
+    ],
+    [
+      76,
+      "00:08:48",
+      "Allan Stewart",
+      "Which means that we are ultimately talking about systems, right? And it's not what an individual does that matters so much. I mean, sometimes it does, but ultimately it's all of these interactions between different developers that matter. And when we think about systems, it leads me to think about Deming and some of these ideas that he brought up, his philosophy of system and the systemic effects, where what we really want to do is raise the tide, right? The rising tide lifts all boats, and we want to make it so that as a system, we are performing better rather than focusing overly much on individuals, because there are so many variations, right? There's so many confounding factors."
+    ],
+    [
+      76,
+      "00:09:40",
+      "Dave Adsit",
+      "Yeah, I definitely have those same thoughts when we start talking about how do we improve the system as a whole? Like, what, what are we doing to enable this person to have high productivity versus that person who has low productivity? What kinds of work are we putting in front of them? What kinds of, what kinds of facilitating mechanisms are in our system that allow people to tackle and perform work that is valuable to us? So one of the things that comes up often in leadership is, how do we measure the success of this organizational transformation we want to do? We're looking at the system. We want to make a change to it. How do we know that what we did was successful?"
+    ],
+    [
+      76,
+      "00:09:40",
+      "Dave Adsit",
+      "And the question that I always come back with is like, \"well, how are we measuring the productivity or the whatever of the system right now?\" Like, if we're looking at a characteristic we want to change, what is the current measurement that we're using? Is it effective? Do we even know if it's effective? And so I think that that's one of the, one of the things that becomes a requirement is, like, what is our baseline and how are we capturing our baseline before the change, if we in fact want to measure the success of a change? Sometimes a change is so radical. You know, we talk about Kaizen as being incremental change, incremental improvement, and there's the, the counterpoint, which is the Kaikaku, which is the radical change, right?"
+    ],
+    [
+      76,
+      "00:09:40",
+      "Dave Adsit",
+      "Sometimes we want to make a radical change and we know everything's going to be so different and it's going to be in so much turmoil for a while that we're not worried about measuring the before and the after in objective terms. We don't need the numbers to tell us that this was a good improvement. Going from waterfall to installing Scrum was an improvement because we installed Scrum and now we get feedback on a two-week cycle versus a 24-month cycle. We know that's an improvement because we couldn't steer the organization effectively if we're only measuring once every 24 months."
+    ],
+    [
+      76,
+      "00:11:38",
+      "Allan Stewart",
+      "There are many things that we could measure. And sometimes it's hard to tell the difference between them. Like, why does DORA want us to measure something like how often we're releasing, but doesn't want us to measure things like how many meetings we went to or how many lines of code we produced? And one of the things that has really helped me to break this apart is things that you have shared around the concept of inputs, outputs, outcomes, and impact. Because when we start categorizing these, we start to see a pattern that some of them are stronger measures, right? They're more load-bearing, as it were, and others are not."
+    ],
+    [
+      76,
+      "00:12:30",
+      "Dave Adsit",
+      "Yeah, that's right. And I got this from Jeff Patton, who is well-known in Agile and software craftsmanship for his coaching capability. So he put together a video about these four points in your system where you can measure and the relative effectiveness of those measures. And so if we talk about inputs, outputs, outcomes, or impact, we can go through those one at a time. Inputs are effort, hours in chair, ideas, the code that you wrote by hand, the code that your LLM wrote for you. All of those are your inputs. And then your outputs are completed features or pull requests or releases or documents that you've written. And it's easy to see that we can measure inputs, we can measure outputs, and we could get potentially some value. I've been measured on both inputs and outputs at different jobs."
+    ],
+    [
+      76,
+      "00:12:30",
+      "Dave Adsit",
+      "I've worked an hourly job where they paid me so many dollars for every hour that I was clocked in. That was strictly based on inputs, not productivity or performance or anything. Just, did you show up? Were you clocked in? Here's your paycheck. I've also worked at jobs where every meeting that I had with my manager was about the documents being written. \"Okay, do we have the documents for this feature? Has this feature been properly documented? Did we get all of the approvals before we started the feature?\" All of that. That was all my job. My actual job function was to produce and manage documents, not produce and manage code at that organization. But those, I think we've all been measured on those, and we don't find them very satisfactory as software developers, thought workers in general, especially software engineers."
+    ],
+    [
+      76,
+      "00:12:30",
+      "Dave Adsit",
+      "Where it starts to get interesting for me is when we start talking about outcomes, which are, I like to say, customer impact, changes in customer behavior. Those are your outcomes. And so did we increase or decrease the renewals or churn? Did we decrease churn? That's always a goal. That's a change in customer behavior. We did something to the software and then, hopefully, now the churn is lower. Are people using a feature? We wrote it, we released it, it's out there, is any, does anyone care? Is using that feature becomes a measurable customer outcome? Are people accessing data? Did our NPS or CSAT change in some way to get us closer to a target? Is there daily active users, DAU, MAU, is that better in some way? Basically, all of these actual users of the system changing their behavior."
+    ],
+    [
+      76,
+      "00:12:30",
+      "Dave Adsit",
+      "That's the kind of thing that, those are the outcomes. Uh, and I think the first thing I'm going to say about outcomes is you better have really good observability to even know. And then the, the last one is impact, or business impact. And those are the changes in the business metrics or the financials for the company, the ARR, MRR, the revenue, the profit, your stock price, all of those. Those are the kinds of things that show up when your executive team does a presentation to the company."
+    ],
+    [
+      76,
+      "00:12:30",
+      "Dave Adsit",
+      "And they say, \"these are our targets for the quarter.\" And everybody looks at each other like, \"I don't know how my work impacts MRR.\" And so you just go back to doing whatever you were gonna do anyway, because you got the rah-rah speech and it completely failed to motivate you in the correct direction, because you really have no idea. And so between inputs, outputs, outcome and business impact, business impact is where your executive team is focused, where your CFO, your CEO, that's where their head is. And so they're often going to set company targets around things like that. And that's good, because that's how you measure the health of the business. But how do we get there? We have to step back at least one step to, what are the outcomes? Are we getting more customers on platform? Are they using it more?"
+    ],
+    [
+      76,
+      "00:12:30",
+      "Dave Adsit",
+      "Are they engaging more? Are they getting more value? Are they sharing with their friends the value they created because it was so good? I mean, I can imagine a scenario where we increase customer engagement by making it harder to do the core things that they've done. I've heard a lot of complaints about that in the last years, but that's not our goal, right? Our goal is to get people to use and love our product. And so we need to set goals that are close enough to the actual work that we're doing, but lead to the business impact that we're hoping for."
+    ],
+    [
+      76,
+      "00:17:10",
+      "Allan Stewart",
+      "I feel like for a long time in society, and maybe ever since the industrial revolution, honestly, we've conditioned ourselves to think a lot in terms of our inputs and outputs. But a lot of businesses these days really don't care about those things. And certainly customers rarely do, because it's the outcomes and the impact that they care about. And there's kind of a simple test that you can put to this, and you can ask, would you rather have somebody who puts in a lot of effort and they work 80 hour weeks and we get the same kinds of results that we're getting right now? Or would you rather have them work for two hours and we make more money, right? Like, our revenue goes up. And the obvious answer is, well, we want the revenue."
+    ],
+    [
+      76,
+      "00:17:10",
+      "Allan Stewart",
+      "It's like, I don't actually care how long the person is sitting at their desk working. I don't care how many lines of code. I don't care about these other things that they're doing. What I care about is the ultimate result. And so as we look at these different things that we could measure, I like grouping them based on these categories, because it makes it a lot easier to tell which ones are going to actually matter, which ones are actually going to help us and which ones are just measuring a thing that, I guess, ultimately doesn't matter."
+    ],
+    [
+      76,
+      "00:18:49",
+      "Dave Adsit",
+      "Yeah. It makes me think of econometrics, which is the branch of economics that that studies statistical models and apply statistical and mathematical methods to economic data. And one of the things that I hear a lot in the economic circles is like, \"you can't do good economics without a theory.\" You have to have a theory of how things work, and then you can use econometrics to measure and validate and test your theory to see if it works. But you can't start with a big old pile of data and just do analysis on it until a theory pops out. You have to start with the theory. And I think that's a business is very much like that. You have to have a theory of, if we produce something like this, customers will like it and pay us. So let's build features to test whether that is true."
+    ],
+    [
+      76,
+      "00:18:49",
+      "Dave Adsit",
+      "Can we create a system that our customers engage with and pay us for? And so I think that that kind of brings the inputs, outputs, outcomes, and impact all together as, like, one cohesive system."
+    ],
+    [
+      76,
+      "00:20:00",
+      "Allan Stewart",
+      "Yeah. And without that hypothesis of, you know, without that theory of what it is that we're doing, just looking at the data, like, you can just end up doing numerology. And you can convince data to, depending on how you want to look at the data, you can almost always get it to support any kind of conclusion that you want if you didn't go into it with some rigor to say, \"okay, hey, let's think about what we're really trying to measure.\" So if we look at some of these things, like ways that I have seen people try to measure productivity in the past, we can group them, right? So the ones that we dislike are things like effort or output, right? That are ultimately measuring those. So, like, how many lines of code did you do, right? How many code commits, right?"
+    ],
+    [
+      76,
+      "00:20:00",
+      "Allan Stewart",
+      "How often or how big were your commits? How often did you change files, right? I'm thinking about during COVID, kind of in the wake of the COVID-19 pandemic, there were all of these articles about measuring whether all the people who used to come into the office and we can glower at them and look into their cubicles in the office and see if they are working or watching cat videos. Now we're going to put monitoring software to see. We're going to put some eye tracking to see, are they actually there? How often did they move their mouse? And those are all effort-based. And ultimately, whether they were sitting there and moving their mouse or not, like, does that matter? And people game the system because they put something there to wiggle the mouse."
+    ],
+    [
+      76,
+      "00:21:47",
+      "Dave Adsit",
+      "There would have never been a market for mouse jigglers if there had not been a market for mouse tracking software. Right. I don't want to pay $25 for a little device I set my mouse on that moves it around my desk in a random pattern. But if you're going to track my mouse movements, I'm going to do it just to spite you. So some of my favorites, or least favorites, are story points. We ask you, \"how big is this in story points?\" Because we all know that nobody's good at estimating. So we're going to break the model and say, \"okay, compare this to other stories we've done. How many points is it?\" And then we're going to measure you on that. And I worked on one team where for two years, every single planning meeting, we said, \"hey, we've never hit our goal."
+    ],
+    [
+      76,
+      "00:21:47",
+      "Dave Adsit",
+      "We've always said we're going to do 65 or 70 points and we never get above 40. Do you think maybe this is the week that we commit to doing only 40?\" And every week we would commit to 65 or 70, and every week we would fail to hit that target. I think pull requests, that's one that gets measured because it's easy to measure. Just because something is an easy measurement does not make it a good measurement."
+    ],
+    [
+      76,
+      "00:22:55",
+      "Allan Stewart",
+      "Yeah. I've never, I've never heard of a customer who's like, \"well, I'll buy this if there was a lot of pull requests used to create it.\""
+    ],
+    [
+      76,
+      "00:23:06",
+      "Dave Adsit",
+      "\"How many lines of code am I purchasing?\" I will say that there are a few counter examples in the physical world. I worked with a guy briefly who had been a mechanic, and he had one bad experience where he repaired someone's lawnmower because they had overfilled the oil reservoir. He dumped a bunch of the oil out and then tried to charge the lady $65, and she wouldn't pay him Cause she's like, \"all you did is dump oil out.\" And he's like, \"you paid me for my knowledge. This didn't work. It was so broken. You were willing to load it into a car and bring it to my shop so that I could work on it.\" He always did his work behind the closed garage door after that. There you go. But we've had similar things in engineering."
+    ],
+    [
+      76,
+      "00:23:06",
+      "Dave Adsit",
+      "I have worked at an organization that wanted to measure the churn on a file. They're like, oh, if there was a hypothesis that if you touch a file often, you must not be doing good work on that file. You are introducing churn into the code and you're not doing effective coding, which was kind of crazy, considering that we were also a shop that told everybody to do iterative development and release features every day. And those features would often be an improvement to the feature you released the day before. But it was easy to measure the churn. Did you come back and change the file again? And it was hard to measure, are you making progress towards our goal?"
+    ],
+    [
+      76,
+      "00:23:06",
+      "Dave Adsit",
+      "And so they had churn, which led to this idea that you could have the time it takes you to get to an effective 100 lines of code, which are lines of code that didn't have high churn. They didn't churn again after you had written them. And so all of that I've seen used as ineffective measures of outputs."
+    ],
+    [
+      76,
+      "00:24:52",
+      "Allan Stewart",
+      "So on the other side of the fence, then, we've got things that measure outcome or impact. So you could measure things like the number of times you deployed to production, or the rate, right? Like, how many times do you deploy in a month, in a week, in a day? The time from an idea to when that idea gets released out to customers, right? Sometimes we talk about this as, like, the attacked time. We can look at things like defect or bug rates or our change failure rate. How much time did go between failures? What's their mean time to recovery? And I think it's no coincidence that this aligns with a lot of the research that has happened recently, right? We mentioned DORA before. A lot of these DevOps related findings fit into these categories of, well, what was the outcome, right?"
+    ],
+    [
+      76,
+      "00:24:52",
+      "Allan Stewart",
+      "What was the impact, right? If we ship a feature that gives new ways for people to pay us money, well, then we can start measuring. It's like, \"oh yes, they did pay for that.\" There was a direct financial impact from doing that. And suddenly we know that it was valuable to the company, as opposed to, well, how many lines of code? Is this really a 13 point story that we released? That doesn't matter. Nobody cares about that. They care about how much money is transacted. That's right."
+    ],
+    [
+      76,
+      "00:26:26",
+      "Dave Adsit",
+      "Yeah. And I, it kind of brings me back around to the idea of measuring team versus individual productivity, and, you know, different parts of our software, different parts of the system are going to have different complexity or more constraints. So if I produce three lines of code in this extraordinarily difficult algorithm, that might take me a month to understand and know what three lines of code to add or remove or change, versus if I'm cranking out web pages and I'm doing hundreds and hundreds of lines of code every day, especially if you start counting the copy as lines of code. You just get thousands of them. And if you're going to measure me on my lines of code produced, there are ways to game that really easily."
+    ],
+    [
+      76,
+      "00:26:26",
+      "Dave Adsit",
+      "I can just produce very verbose code with extra variable declaration, things that don't add any value and, in fact, make the code harder to work with and work in. But if I'm measuring the wrong thing, I'm going to get the wrong outcome."
+    ],
+    [
+      76,
+      "00:27:32",
+      "Allan Stewart",
+      "I think it's fascinating that the whole, like, token maxing space, how it fits into here. Because as far as writing code, tokens were all about an input, right? It's an input for your input. But yet there is actually a strong correlation of spend token equals spend money. And so it was kind of a perverse incentive for people to try to maximize their use of these"
+    ],
+    [
+      76,
+      "00:28:03",
+      "Dave Adsit",
+      "tokens. There's a few things working against us as an industry in that case. One of them is that it is easy to measure the number of tokens spent. Presumably, we hope. We hope that it is easy to measure the number of tokens spent because everybody's paying based on the tokens consumed. So it's easy for the AI vendors to measure tokens, and they get compensated directly based on increasing the number of tokens. So it was easy and a clear win for them to create a token leader board and sell that to managers as, \"this shows the engagement of your team. This proves that your team is getting the benefit of the AI you're paying for.\" When in reality, you're exactly right. This is just an input. It's an expensive input too, or can become an expensive input."
+    ],
+    [
+      76,
+      "00:28:03",
+      "Dave Adsit",
+      "And it's not, it may, that input may create more outputs, and it doesn't necessarily correlate with the outcomes, which is where we really need to start being careful and being intentional about our measurements. The outcomes, the changes in customer behavior, is where it becomes critical. And so that's where I want to start focusing. And I want to set goals for teams around, \"hey, move this outcome, change this customer behavior in this way, try 10 or 12 times.\" And honestly, we can walk back and say, \"hey, we can generate these features or these outputs a lot faster by using the AI.\" And in which case, this is a fantastic investment because we can produce 10 versions of this and test them against each other, et cetera. There's a lot of benefit to be had from that, but not strictly on the, are we spending more tokens?"
+    ],
+    [
+      76,
+      "00:28:03",
+      "Dave Adsit",
+      "Therefore, it's good. No, no, that's not true. Are we changing customer behavior faster because we are spending tokens? We might be. If we're using them effectively, we hopefully are."
+    ],
+    [
+      76,
+      "00:30:03",
+      "Allan Stewart",
+      "And so as we look at these things that we're measuring, and oftentimes it takes a lot of work, right? Like, you're at a meta level when you start measuring. You say, \"oh, now we're going to do work to evaluate our work.\" And if you're not careful, those secondary system effects start to pop up, where now you're not delivering any value to your customers. But if you don't measure it, you don't know if there's some place that you can improve. And so in my mind, that takes me back to kind of a fundamental question, is like, why were we doing this in the first place? Right? Developer productivity gets talked about a lot in the industry. Why? Why do we care about measuring productivity? And at a base level, I think it becomes pretty obvious. It really comes down to money, right?"
+    ],
+    [
+      76,
+      "00:30:03",
+      "Allan Stewart",
+      "It's like, are the developers doing, are they worth the money that we're giving them? Developers have been very expensive to hire, and it takes a long time to get code written. And that may be changing right now, but was it worth it is ultimately the question that they're asking. Yeah."
+    ],
+    [
+      76,
+      "00:31:20",
+      "Dave Adsit",
+      "And if you look at a P&L statement for most companies, payroll or staffing is going to be one of the biggest line items on that P&L. And so, of course, everybody's focused on, how do we get the most benefit out of this? And are we getting what"
+    ],
+    [
+      76,
+      "00:31:36",
+      "Allan Stewart",
+      "we paid for? I read an interesting article as I was preparing for this, where Kent Beck and somebody else named Gergely Orosz, I probably just butchered his name, and so I apologize to him in advance. But they talked about measuring developer productivity. And one quote that I liked out of that article, they say, \"by high performing, we mean teams where developers satisfy their customers. They feel good about coming to work. And they don't feel like they're constantly measured on senseless metrics, which work against building software that solves customer problems.\" And I like that quote, because it is so hard to measure productivity. It's obvious why we care, but that quote really kind of comes back to those same concepts, right? Like, what were the outcomes? What's the impact? And some of those outcomes that are important for a developer team might be things like retention."
+    ],
+    [
+      76,
+      "00:31:36",
+      "Allan Stewart",
+      "If you measure them, if you, if you beat people down with their, you know, number of pull requests and the number of times that, you know, uh, somebody has to kick back or reject their, uh, their commit, you're going to just destroy the morale, and then, and then they're gone. And so high-performing can't just mean, did we churn out a lot of stuff? Did we make the most slop? But instead, it has to come back to, was it worth it? Did we get our money's worth out of it?"
+    ],
+    [
+      76,
+      "00:33:15",
+      "Dave Adsit",
+      "Yeah, it's fascinating, because as soon as you said retention, my mind immediately went to customer retention. Are we building things that are delighting our customers and keeping them engaged with our product and using it and paying for it? But then you immediately went to staff retention, which I feel like is a huge, important thing that we need to be measuring as engineering leaders. How well are we doing at creating a system that people want to work in? And is that a productivity metric? It's never been one that I've seen discussed in the \"we need to improve productivity\" meetings. But it is something that is very correlated with the highly productive organizations I've worked in. People like them and they want to stay. And when those organizations become low performing, low performing, people do want to leave. And there's a lot of reasons for that."
+    ],
+    [
+      76,
+      "00:33:15",
+      "Dave Adsit",
+      "But one of the things that I have experienced in the 25 years I've been in industry is every good engineer I've worked with has wanted to have a positive impact on the system and the product that we're working on. Everyone, I've noticed it every time I've gone to hire people, the people who want to come in and have a positive impact are the people you want to hire, because they will come in and have a positive impact on your system and your product. And so that idea that you're creating an environment where people can have that impact, they can have a positive, they can impact the customers, they can impact the product, they can whatever, those are the environments that people want to stay in. And so if you're measuring employee churn or turnover, that might be a really powerful indicator."
+    ],
+    [
+      76,
+      "00:33:15",
+      "Dave Adsit",
+      "Though I will say it's a very lagging indicator. You can create a terrible environment for quite a while before you start seeing your highest performers, your most productive people leave. I think about the intent behind the question, right?"
+    ],
+    [
+      76,
+      "00:35:12",
+      "Allan Stewart",
+      "So we understand that usually these questions about productivity are questions about dollars spent, but there's often some other thing driving the question, right? So, and, and often that guides or, um, or tempts us down certain measurement paths, right? Is it because the leader wants to fire our bad performers, or, like, we're stack ranking so that we can just get rid of the, the dross, the bottom 10%, they must be the worst? Is it a question about investing into the engineering organization? Is it a question about cost reduction? There are various ways that this productivity question gets asked, and different intents require different kind of measurement, different kind of approach. And so then the related thing to all this, the thing that's related to productivity, that is motivation. How do we keep people motivated in doing what we want them to be doing?"
+    ],
+    [
+      76,
+      "00:35:12",
+      "Allan Stewart",
+      "How do we get them to come to work and get them to create these outcomes, this business impact that we want?"
+    ],
+    [
+      76,
+      "00:36:31",
+      "Dave Adsit",
+      "Yeah. To me, this is something that's been kicking around, kind of asked and answered by Dan Pink when he wrote the book Drive. He basically took all of the research that had been done up to that point and said, \"hey, by the way, the ways that we've been measuring productivity and motivation don't work in a modern environment.\" So the Taylorist approach is, we're going to measure widgets. And we can incentivize people to produce more widgets by saying, \"hey, if you get an extra 10% more widgets, you get a cupcake at the end of the day,\" or whatever. You create output-based incentives. If we get the output we want, we will give you an incentive. And Dan Pink said that works for people who primarily produce physically or with their hands. And it doesn't work for people who produce primarily with their minds."
+    ],
+    [
+      76,
+      "00:36:31",
+      "Dave Adsit",
+      "And so his approach is, you've got to create three things, autonomy, mastery, and purpose, or create an environment that encourages autonomy, mastery, and purpose. At the end of the day, it all boils down to step one, which is stop demotivating people. Most of the time, if you've hired a productive thought worker, the reason they're unproductive is because you've created some kind of management ritual or tool or practice that is demotivating them to do the work that you wish they would do. So step one is stop demotivating, stop micromanaging them, stop limiting their opportunities for growth and improvement, and stop telling them what to do versus enticing them to do good work for you, right? If we look at it, autonomy is being able to leverage your own judgment around the work that you're doing and prioritizing."
+    ],
+    [
+      76,
+      "00:36:31",
+      "Dave Adsit",
+      "Mastery is being able to improve your work, improve in the work that you can do, in your knowledge or understanding, your breadth and depth. And purpose is, are we building something that we want to be part of? You know, there've been a few companies that I've worked at where I learned the hard lesson that I didn't want to build the thing that they were building. I didn't want to be part of it. I didn't think the world was going to be a better place if we built a better version of that software. And so I left those organizations because I didn't want, even though I thought I could lean into autonomy and mastery and ignore purpose. I needed all three of them in order to really succeed."
+    ],
+    [
+      76,
+      "00:36:31",
+      "Dave Adsit",
+      "My favorite Adam Smith quote is that \"man naturally desires not only to be loved, but to be lovely,\" or to be that thing which is natural and proper object of love. All of that is to say, we want to do good work. People want to be known for the good work that they do, and they want to do good work. Like, we don't want to be falsely praised for work that somebody else did or not producing value when, or people think we produce value when we didn't really. Like, we want to do good work and be known as someone who does good work. And so to me, that's kind of the idea of stepping out of your way in leadership and letting people lean into true motivation through having autonomy and pursuing mastery towards a purpose."
+    ],
+    [
+      76,
+      "00:39:57",
+      "Allan Stewart",
+      "I really like looking at motivation as one of the principal ways that we can improve our productivity, just because of what you're saying, that people want to do a good job. They want to be incentivized. And I think about the kinds of incentives that have not worked for me, right? Make this many widgets and you get a cupcake. The developer equivalent of that is, \"hey guys, if you could just work late tonight, we'll buy pizza.\" Like, oh, well, sorry. We were already software developers working in an industry where we're highly paid and we can afford pizza. We know how to get pizza and we know who we want to spend our time eating pizza with. But on the other hand, other kinds of things that motivate me, for me, architecture is really important."
+    ],
+    [
+      76,
+      "00:39:57",
+      "Allan Stewart",
+      "I like to look at a system and see how I can improve it. And oftentimes improving it helps us to scale better or have some other useful outcome for the business. And so aligning those things is just really important. And so what do we do? We've got this history of software, developer productivity, very hard to measure. We know a little bit about why we want to measure it. What we're trying to do, but how do we get there? And I think the first thing that comes to mind for me as far as, like, well, what do we do if we want to understand productivity? The first place that I like to go to is the actual developers that are doing the work, the managers, direct managers of those developers, right?"
+    ],
+    [
+      76,
+      "00:39:57",
+      "Allan Stewart",
+      "This is asking the boots on the ground, because so often they know that they are, they already know who your low performer is, because they're annoyed with them day in or day out. Or conversely, they know who the high performer is, because that person is making their life easy. They don't need special metrics to figure out productivity. They often have a, a good understanding of it. The only caveat with that is that developers do get disconnected. There are some dangers of measuring outcome and impact because team dynamics are hard, like the hens that we were talking about before. But more, developers, they don't get to choose usually what it is they're building. Some changes have an outside effect, outsized effect on the outcomes and the impact. And it doesn't correlate necessarily to the difficulty. And so, like, which changes actually mattered?"
+    ],
+    [
+      76,
+      "00:39:57",
+      "Allan Stewart",
+      "It's hard to say, because I shipped feature X and I did these three bug fixes that, that actually materialized into an improved MRR or a reduced churn. So that's kind of the big caveat I have there, but it's still a wonderful place to get started, just by going down and asking, it's like, \"hey, what could make this better?\""
+    ],
+    [
+      76,
+      "00:43:10",
+      "Dave Adsit",
+      "I have very rarely worked on a team where someone was underperforming and no one knew. Basically, every time I've worked on any team of any size, like, you go to the people on the team, they know. They know who is just showing up, punching the clock and not getting anything done. It's really hard to hide."
+    ],
+    [
+      76,
+      "00:43:30",
+      "Allan Stewart",
+      "Aren't we more productive now that we've got AI? We can write that code so fast. Maybe we could be, it's very possible."
+    ],
+    [
+      76,
+      "00:43:38",
+      "Dave Adsit",
+      "If we are improving our outcomes and getting to outcomes faster, we could be much more productive than we were, if we're leveraging those inputs and outputs properly. It's also very possible that we're just churning out a bunch of slop faster than ever. We could be releasing tons and tons and tons of features that no one wants and no one will use. And, in fact, make people less likely to use the product because it's too confusing or too busy or whatever. You know, you can, you can go the wrong way really quickly. Well, the thing is, is you can go very quickly by leveraging an LLM to write code for you. And if you're going the correct directions, if you're producing good outputs and definitely improving the impact or the outcomes, right?"
+    ],
+    [
+      76,
+      "00:43:38",
+      "Dave Adsit",
+      "If you're producing good outputs and good outcomes, then you can do that very quickly. And if you're producing bad outputs and bad outcomes, you can also do that very quickly."
+    ],
+    [
+      76,
+      "00:44:36",
+      "Allan Stewart",
+      "Yeah, I think ultimately the jury is still out, and maybe for quite some time, because it was already so difficult to measure productivity that it's equally hard, if not more so, to measure how AI affected it. But it does seem to accelerate where you're going, right? So you'll either get to the moon faster or slam into the cliff face faster, just depending on which way your rocket was pointed."
+    ],
+    [
+      76,
+      "00:45:03",
+      "Dave Adsit",
+      "Yeah. Well, and when I talk to people across the industry, I see vastly different outcomes from people using the AI tooling. And it reminds me of that quote that \"the future is already here. It's just not evenly distributed,\" from the sci-fi author, William Gibson, that some people are having phenomenal outcomes, which are creating great impact for their businesses. And some people are token maxing for the sake of token maxing and spending tens or hundreds of thousands of dollars annually for no noticeable positive impact. They are falling for the trap of the good metric becomes gamed quickly. And so again, we don't know, and it depends, because it's not evenly distributed."
+    ],
+    [
+      76,
+      "00:45:03",
+      "Dave Adsit",
+      "I have been talking to one of my friends about it, and we kind of did a brainstorm deep dive on the concepts of inputs, outputs, outcomes, and impact, and the LLM impact on software development as a whole. And he proposed a hypothesis that we could leverage the AI tooling to synthesize all the data that we've captured about our system to determine which inputs and outputs are actually creating the positive outcomes and impact that we want for a business. And we could then walk backwards to find it. And at the end of the day, I think that that is very possible. And I think that that is a way to leverage data if we have captured it. And I think there's a lot of potential there. And I don't think you even need an LLM to do any of that work."
+    ],
+    [
+      76,
+      "00:45:03",
+      "Dave Adsit",
+      "It just becomes, like we've said earlier, faster. You can do all of the data analysis without the LLM, but you can also say, \"hey, LLM, I like this model. And here are some things that I've measured in my system. Go figure it out and give me a report.\" And now I've offloaded that work to the LLM, and it's produced something probably a lot faster than I would have produced it had I been doing the analysis myself. So there is a hypothesis"
+    ],
+    [
+      76,
+      "00:47:20",
+      "Allan Stewart",
+      "that we can do that and that we can start to measure. It sounds like one of those problems that feels intractable, but using a tool like AI makes it more possible, right? The thing that you wouldn't have attempted before."
+    ],
+    [
+      76,
+      "00:47:37",
+      "Dave Adsit",
+      "You wouldn't have taken the time. Now you'll give it a shot. Right. So can we measure productivity?"
+    ],
+    [
+      76,
+      "00:47:42",
+      "Allan Stewart",
+      "I don't know. There's still a lot of people out there saying different things about it. Like, I've seen lots of frameworks, just start measuring these things and you'll know. But I've also seen people that I highly respect, like Kent Beck, who says it's just not possible because there's too many confounding factors. It's too hard to get to the answers to questions like, how many times more profit did Joan create than Harry? So for my money, I think that I just prefer looking at those things that measure outcomes and impact, throw away the ones that are focused on inputs and outputs. How many releases did you do? I can game that. Focus on the outcome, focus on the impact. And if you do that, then it helps you to be moving in the right direction."
+    ],
+    [
+      76,
+      "00:47:42",
+      "Allan Stewart",
+      "And then I'd pair that with motivating your people, and especially not demotivating them."
+    ],
+    [
+      76,
+      "00:48:47",
+      "Dave Adsit",
+      "Inputs and outputs, at best, are a proxy measure for the thing we really care about. What we want is to obviously improve the business. And as a guideline of whether or not we're moving in the right direction, I wanna see the customer impact, the customer behavior change. And so if I can make a system that is improving the customer behaviors, then inevitably I will have good business outcomes. Now, if I don't have good business outcomes, if I don't have, if my business isn't viable, if the company is not meeting the needs of customers, it doesn't matter how much effort we put into getting the right framework or tokens or whatever put in and the right number of releases and features out. If it's not what customers want and if it's not creating a good business environment, there's no point."
+    ],
+    [
+      76,
+      "00:48:47",
+      "Dave Adsit",
+      "We'll never get what we want out of it. For me, my goal is to change user behavior and improve the user behavior. And when people game that target, we get more of what we want. And at the end of the day, having a highly motivated software development team is going to produce the outputs that you want, the outcomes that you want, over time, a lot faster and a lot more effectively than any of the other strategies I've seen people try."
     ]
   ]
 }
