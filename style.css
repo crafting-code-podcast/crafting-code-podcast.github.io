@@ -1,3 +1,8 @@
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
 body {
     font-family: 'Courier New', Courier, monospace;
     font-size: 18px;
@@ -19,7 +24,6 @@ nav li {
 }
 
 .content {
-    min-width: 400px;
     max-width: 1200px;
     margin: 0 auto;
 }
@@ -153,4 +157,34 @@ summary:hover {
 mark {
     background-color: #ffff55;
     color: #000000;
+}
+
+pre {
+    overflow-x: auto;
+}
+
+.listing a,
+ul.txt li,
+.hit h2 {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 15px;
+        margin: 4px;
+    }
+
+    .terminal {
+        padding: 8px;
+    }
+
+    #q {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .listing a {
+        padding: 4px 0;
+    }
 }
