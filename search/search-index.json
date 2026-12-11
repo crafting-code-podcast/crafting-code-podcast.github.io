@@ -1499,6 +1499,23 @@
         "Drive. Daniel H. Pink.",
         "The Theory of Moral Sentiments. Adam Smith."
       ]
+    },
+    {
+      "slug": "078-your-first-90-days",
+      "n": 78,
+      "title": "Your First 90 Days",
+      "date": "2026-12-11",
+      "summary": "They say that it takes about ninety days on a job before a person understands where they fit in, who everyone is, how things work, and what the boundaries are like. Unfortunately, new hires are often left to their own devices and are not given much support. So in this episode, Dave and Allan share some ideas about what you should do the next time you are starting a new job. And even if you're not starting a new job, these ideas might help you navigate changes generally. At the very least, it might give you some ways to empathize with others who are new and help them out.",
+      "themes": [
+        "Careers and job changes",
+        "Asking questions and teaching",
+        "Leadership and delegation",
+        "Craftsmanship and professionalism",
+        "Company culture and incentives"
+      ],
+      "references": [
+        "Fearless Change. Mary Lynn Manns and Linda Rising."
+      ]
     }
   ],
   "passages": [
@@ -42361,6 +42378,426 @@
       "00:48:47",
       "Dave Adsit",
       "We'll never get what we want out of it. For me, my goal is to change user behavior and improve the user behavior. And when people game that target, we get more of what we want. And at the end of the day, having a highly motivated software development team is going to produce the outputs that you want, the outcomes that you want, over time, a lot faster and a lot more effectively than any of the other strategies I've seen people try."
+    ],
+    [
+      77,
+      "00:00:00",
+      "Allan Stewart",
+      "Welcome to the Crafting Code Podcast, where we discuss the importance of doing the right thing at the right time with the right tools. I'm Allan Stewart, a software architect, and lately I've been thinking about the practicality of running local LLMs."
+    ],
+    [
+      77,
+      "00:00:29",
+      "Dave Adsit",
+      "I'm Dave Adsit, an engineering leader, and recently I've been thinking about mobile device management. Our topic for this episode is your first 90 days."
+    ],
+    [
+      77,
+      "00:00:39",
+      "Allan Stewart",
+      "So this is in reference to when you're getting started on a job. I've heard it said, as it's sort of like a common refrain, that the first 90 days are really important. But why? Why the emphasis on this specific period of time?"
+    ],
+    [
+      77,
+      "00:00:56",
+      "Dave Adsit",
+      "Yeah, I mean, there's a few reasons, right? One of them is the first 90 days is considered the honeymoon period where you can't really make mistakes and you have a lot of opportunities in front of you and everything is fresh and new and exciting. Right. But also 90 days is about how long it takes to really figure out where you fit in and who the people you need to know are and what you need to do and, like, all of the things. Like, within the first quarter of the year, the first quarter that you're on the team, you are still learning a lot every single day that you show up. And so that 90 days is just, it's kind of a, just a, you know, just a heuristic, right?"
+    ],
+    [
+      77,
+      "00:00:56",
+      "Dave Adsit",
+      "It could be, maybe your company is really good at onboarding and in 60 days you've mastered everything. And maybe they're not very good at onboarding and it takes 100 or 120 days. But in general, in about 90 days, you feel pretty confident that you are contributing and participating and you are a member of the team that you joined."
+    ],
+    [
+      77,
+      "00:02:01",
+      "Allan Stewart",
+      "Right. You've been there long enough that things don't feel brand new. You know roughly what's expected of you and how to do your day-to-day work. And other people don't look at you and say, \"oh, well, they're just brand new.\" Right? So you've lost a little bit of that grace period once you've exceeded the 90 days. And then also, I think the emphasis is important because that time period makes a large impact on how you're perceived, what your long-term stay will be like, or even if you stay. If you take a job and it turns out to not be what you wanted, the first part, those first 90 days, you're much more likely to see people leave for those reasons than if they've been there for nine months or two years or whatever."
+    ],
+    [
+      77,
+      "00:02:59",
+      "Dave Adsit",
+      "Yeah, it's not as surprising when somebody brand new bounces out of the company versus when somebody who's been there for a while bounces out. So one of the things I like to think about in those first 90 days is that you are going through a very important OODA loop. So that's the idea from Boyd around the OODA loop is orient, observe, decide and act, right? It's the four steps that you have to go through if you're a fighter pilot and you want to be successful in air combat. But it's also the four steps you go through when you are setting strategy for a company or a team. It's the four steps you go through when you are a new person on the team."
+    ],
+    [
+      77,
+      "00:02:59",
+      "Dave Adsit",
+      "You need to orient yourself to what's going on around you, observe everything, make decisions, and then take action based on those decisions that you take. And so I just think about, like, being new at a company, you've got a lot to learn. And it's important to understand which things do you need to prioritize. And so that's going to depend a lot on what is your role and what things are expected of you, which of course is one of the things that you need to learn about as you become a new member of the team. Exactly."
+    ],
+    [
+      77,
+      "00:04:15",
+      "Allan Stewart",
+      "You can learn a lot from the job interview process. And ideally, as we discussed in a previous episode, you should be asking questions and finding out what it's going to be like. But at some level, you can't find out what it's really going to be like until you're there actually doing it. And that's when, you know, the revealed truth shows up. So, so yeah, there's, there's a lot to do. So what are some of those things that you need to do in the first 90 days? For me, I think one of the first ones that I look at is getting to know the people, right? Who are the people in your department? What are people in adjacent roles that you need to work with, right? So maybe the UX designer isn't actually on your team, but they have an adjacent role to yours."
+    ],
+    [
+      77,
+      "00:04:15",
+      "Allan Stewart",
+      "Maybe there's a manager of a team that you work closely with that you need to know. There's lots of these kinds of things that might show up. And of course, as you were just saying, which people you prioritize is going to depend a lot on your role. If you're an individual contributor on a team, getting to know your immediate team is of the most importance. But if you are coming in in a leadership role or even a senior individual contributor, you might be expected to behave differently and engage with the social system in a deeper way."
+    ],
+    [
+      77,
+      "00:05:49",
+      "Dave Adsit",
+      "I think of it specifically as who are the people who I need to have a good working relationship with in order to perform my job duties. If I have people reporting to me, it's very important that I get to know those people well and start building a relationship with them. If I'm a more senior level leadership, I'm going to have multiple layers of people below me and I need to get to know who all of those people are and how they all fit together. But I may not have as close of a relationship with people who are further from my actual day-to-day responsibilities. Like you said, if you're a member of a team, it's important to know all the members of your team. You need to know, who do I ask when I get stuck?"
+    ],
+    [
+      77,
+      "00:05:49",
+      "Dave Adsit",
+      "Who do I go to when I'm ready for the next task? Who do I go to lunch with if you're working in an office or if you're a hybrid type of a role? And then there are those people who are in adjacencies. And I think one of the things that's interesting is it's important for us to get to know the people and how the system of people is put together. There's a lot of ways to build a product development organization. A traditional way is that you've got the product org and the design org and the ops org and the developer org. And you may be in an organization that has thrown all those together under one general manager. And so you and your PM and your UX designer all report to the same manager who reports to the same senior leader."
+    ],
+    [
+      77,
+      "00:05:49",
+      "Dave Adsit",
+      "Or you could all be in completely different parallel organizations that only come together at the very top of the company on the executive team. And it's important to understand some of those dynamics because it affects the incentives that people have in the way they deliver the work day to day."
+    ],
+    [
+      77,
+      "00:07:43",
+      "Allan Stewart",
+      "The other thing that makes me think of, you're there in your first 90 days, you're getting to know people. It's so important to be professional, right? You're showing your work ethic. You're letting people understand who you are. Are you the kind of person who is on time to work and meetings? Are you the kind of person who is late? Do you ask insightful questions or are you just kind of shooting from the hip and taking a wild guess at how things ought to work or trying to bring your culture or processes from prior workplaces in where they may not fit?"
+    ],
+    [
+      77,
+      "00:07:43",
+      "Allan Stewart",
+      "And so being professional and thinking about, \"hey, how do I show up for other people?\" Are you showing up to saying, maybe it's to go to lunch, maybe it's a meeting or optional meetings or onboarding things, you know, accepting those and putting your best foot forward, as it were."
+    ],
+    [
+      77,
+      "00:08:53",
+      "Dave Adsit",
+      "Yeah. And this can be very different depending on what level of remote work you're doing. If you are five days a week in the office type of a company, then how these things happen and how they come together expresses itself very differently than if you are a hybrid three days in the office type of a situation, or if you are fully remote. And you know, if you're fully remote, then there, you have to put in a lot more effort around the social niceties of working together with other people than you have to do if you're in person there. You know, there's obviously trade-offs, right? Like, nobody knows if you didn't shower if you're fully remote, but they do know if you're two minutes late for every single meeting. They do know if you never accept any of the meeting invites."
+    ],
+    [
+      77,
+      "00:08:53",
+      "Dave Adsit",
+      "They do know if you skip all of the team fun times or department game times or happy hours. Those, those things are typically put together very intentionally to help create the kind of culture we want in an organization."
+    ],
+    [
+      77,
+      "00:10:00",
+      "Allan Stewart",
+      "As an example of that, at my job, we are fully remote, but we have a standing Zoom room where developers can join in and be present, you know, and we can have discussions. And a lot of time it's quiet, especially now we're working in a lot more with LLMs. We're not doing as much collaborative coding as we had in the past. And it's optional. Nobody has to be on there. But if you're not on there, you are communicating something too about your presence and whether or not you are willing to interact with the other members of the team."
+    ],
+    [
+      77,
+      "00:10:40",
+      "Dave Adsit",
+      "Yeah. Be willing to ask the question that you would have asked if you were sitting next to somebody, you would just turn to the side and say, \"hey, what is this? How do I do this? How does this work in our system?\" Or being willing to receive those questions and answer them for somebody when they've got, you know. Yeah. Right. So you need to get to know the people and you need to get to know how people interact with each other and how they work together and how the team dynamic is and how it gels. And I will say teams are immutable. Every time you make a change to a team, you've effectively created a new team."
+    ],
+    [
+      77,
+      "00:10:40",
+      "Dave Adsit",
+      "But if you create a new team by adding someone in the case of new hire, most of the team is going to still be the same and going to still immediately adopt most of the same characteristics and behaviors because the team that existed is comfortable with them as they are. So the next thing that you need to get to know is the product or the product portfolio. What are you building? Why are you building it? What do the customers want? What is the business want? What is it that we're here for anyway? Because nobody hires software engineers or anybody in the engineering field if they don't actually want something to be done, some goal to be accomplished. And you need to understand what that is and how maybe you're working on one product in a broader portfolio."
+    ],
+    [
+      77,
+      "00:10:40",
+      "Dave Adsit",
+      "Maybe you're working on two or three different adjacent products, or maybe there is only one product in the portfolio. You need to know all of those things. You need to know how they all, how it all fits together and what your work product contributes to the product of your company."
+    ],
+    [
+      77,
+      "00:12:25",
+      "Allan Stewart",
+      "Another thing that I think about a lot during the first 90 days is what does the product development system look like, right? What is the SDLC like? How does work come into your queue and how does work go from an idea to being released? And was the release decoupled from the deploy? What does the system health look like? Observability? Even who your customers are, the people using the product, understanding those aspects of the system are really important so that you can jump in and participate in the process. There have been times where I've been new on a team and part of my job is to help improve those processes. But if you don't understand how things work first, then it's hard to gauge the expectations of everybody around you. And it's hard to make a impactful or lasting change. Yeah."
+    ],
+    [
+      77,
+      "00:13:26",
+      "Dave Adsit",
+      "And I've definitely worked with people who've come in and said, \"hey, what we need to do is implement a, an automated build system and and with, with tests, automated tests running,\" and, and you, as somebody who's on the team, I'll point to it and say, \"yeah, we have one of those already. What would you like to get to know it and how it works so that you can suggest improvements to said system?\" But, you know, like, we bring our baggage with us. Right. And so we may expect, hey, the last company I worked at didn't know how to do all of these really important engineering things. So I assume the new company doesn't either. I'm going to be the guy who comes in and rescues the team from itself. And so it's important to orient yourself to what the team is doing."
+    ],
+    [
+      77,
+      "00:13:26",
+      "Dave Adsit",
+      "Observe what's going on around you before you make decisions and take actions, right? It comes back to that same OODA loop again. It's also important to understand what you are going to be responsible for and what expectations people have for you in the context of that software development system. Are you on a team that has done an aggressive shift left? And now you, as the developer of the code, are expected to also update the Terraform scripts when we need bigger servers. And you're expected to write the tests and babysit the deploy through the process."
+    ],
+    [
+      77,
+      "00:13:26",
+      "Dave Adsit",
+      "You know, are you expected to know all of these things or does your company have a very strong separation of responsibilities where you write, you, you know, take the ticket off the queue and write the code and put the code in the PR and then somebody else approves it and pushes it through the process? Like, what kind of organization is it? And, and what are the other people on the team expect of you? Is there an expectation that you will fix X number of bugs in your first two weeks and, you know, do some bug fixes and then pick up some small features and then work on some medium features, you know, that kind of thing?"
+    ],
+    [
+      77,
+      "00:13:26",
+      "Dave Adsit",
+      "Or is it, \"hey, you're going to sit down with the architect on the team and the two of you are going to work on whatever meaty thing he had in mind for that day\"? And so the expectations could be very different for a lot of different organizations, depending on what they are trying to accomplish by adding a new person to the team."
+    ],
+    [
+      77,
+      "00:15:52",
+      "Allan Stewart",
+      "I think a lot about the importance of asking questions, and asking questions in my mind is important as how it ties into the OODA loop that you were talking about, because it's not just to, it's not just enough to observe things and say, \"okay, now I am, I see what's going on.\" But one of the first decide and act loops that you can do is decide which questions are most important based on what you're seeing, ask them to get information. And then you're not just passively going through the environment and trying to hope that all the important things emerge, but you're actually going out and eliciting those. And you're saying, \"hey, I don't know this. And I think it's important.\" Or, \"I feel like there's a gap in my understanding over here.\" And you're actively taking care of those, right?"
+    ],
+    [
+      77,
+      "00:15:52",
+      "Allan Stewart",
+      "So that there's going to be some things that just pop up in your face, right? Like, somebody will say some kind of acronym or term that you're unfamiliar with. Well, ask, find out, what does that mean? Build up your context of how things work, why they work, and set your assumptions aside for a little bit. So you don't end up in a Chesterton's fence scenario where you're like, \"hey, I'm ready to move this fence.\" And you have no idea why somebody put it there in the first place. Yeah. When you're"
+    ],
+    [
+      77,
+      "00:17:22",
+      "Dave Adsit",
+      "walking along, you're like, \"oh, there's a fence here. And that's inconvenient for me because I'm trying to go that other way. And we should tear the fence down so that it's easier for me to go from A to B.\" Like, okay, but why did somebody take the effort to put it there in the first place? And that is an important thing to understand. When it comes to asking questions, I expect new team members, new staff to be asking questions often, lots and lots and lots of questions. I also expect that the questions somebody asks in their first week are different from the questions they ask by day 90. By day 90, I expect that they've observed a lot and they've become very oriented to the system. And now the questions that they're asking are of a different nature, a higher level, they're deeper, they're something."
+    ],
+    [
+      77,
+      "00:17:22",
+      "Dave Adsit",
+      "They're not the same questions as the first day. Right. And so that first 90 days is an opportunity for us to gain enough understanding of the system that we can ask those, the different category of question that is expected from somebody who's been there for a minute. And so take that opportunity to ask all the questions and learn from them so that you can participate on a deeper level with the team. You know, all of our early questions are going to be pretty superficial and then later they shouldn't be."
+    ],
+    [
+      77,
+      "00:18:43",
+      "Allan Stewart",
+      "Absolutely. I start to get nervous when a new hire is not asking enough questions because I know for sure that I'm busy doing all of my regular work. And I know that there's a lot of complexity in all the systems that I work in. And so there are bound to be things that I have forgotten to tell somebody new, or I didn't want to drown them by spraying them with the fire hose of too much information. And I said, \"okay, you know what? Maybe they're not, I don't know if they're ready yet.\" And instead of trying to, I guess I don't like it when there's the feeling of, \"are you okay? Do you need to, do I need to babysit you? Do I need to hold your hand still?\" Because if you're not asking any questions, then I don't know."
+    ],
+    [
+      77,
+      "00:19:32",
+      "Dave Adsit",
+      "Right. Right. So we already mentioned that different members of a team are going to have different things they need to prioritize when they're onboarding. So let's talk a little bit about leaders on a team. What do leaders need to do and who is included in leaders? Let's include all of the people who have management responsibility as well as anyone who is an architect. Because I mean, that's a similar level and different type of responsibility to the system."
+    ],
+    [
+      77,
+      "00:20:02",
+      "Allan Stewart",
+      "I always think about those in terms of both of them need to have high overlap as far as, like, soft skills, people skills, doing interaction with teams. It's just that the one skews more towards the people side of the equation and the other skews more towards the technical side. But you got to have both on both sides."
+    ],
+    [
+      77,
+      "00:20:25",
+      "Dave Adsit",
+      "Right. So one of the things that I expect is that managers and architects will quickly come up to speed on what is the capacity and productivity of the system. Like, what can the team accomplish? What can this software development, socio-technical system actually do anyway? What can it do now? And maybe start thinking about what would I like it to be able to do by the end of the 90 days at least? So you're going to have to get to know all of the people. You're going to have to get to know the people on a very deep level. What are your teams working on? What does the morale of the team look like? And I expect that both managers and architects are thinking about that. Specifically, what are the teams working on is critical."
+    ],
+    [
+      77,
+      "00:20:25",
+      "Dave Adsit",
+      "And what does morale look like can be greatly affected by both managers and architects, though the managers probably have a little bit more responsibility there. Then we start getting into things like, are people in the right seats? Are the teams set up properly? Should this person be moved to that team? Is this team have enough people? Or should I, you know, maybe this team is overstaffed given the complexity of the problem they're working on. So one of the other things is, like, what does our ongoing investment look like in staffing? Are we in an active hiring and growth process right now? Or are we stable with just backfills? Or are we in a decline? We're probably not in a decline if we have somebody new who just joined the team."
+    ],
+    [
+      77,
+      "00:20:25",
+      "Dave Adsit",
+      "We're probably not, you know, reducing the staffing on this, in this area of the company. We're probably at least stable, if not growing. And then as, as I get to know people from a leadership perspective, one of the things I'm looking for is, are there any issues that need to be addressed and are they urgent? So, you know, maybe they are. And those are the kinds of things that if you're a, if you're a new manager on a team, you're probably going to be doing one-on-ones with most of the staff that reports up to you, whether it's direct supervision or skip levels or whatever. As you do those meetings, you need to be listening for indications of problems in the organization."
+    ],
+    [
+      77,
+      "00:20:25",
+      "Dave Adsit",
+      "There may be some things that need to be addressed urgently, but a lot of things you can probably feel them out and see what's going on. And you'll have some time to come up with a strategy for addressing things that you learn about in those first 90 days."
+    ],
+    [
+      77,
+      "00:23:05",
+      "Allan Stewart",
+      "As an architect, I think about those issues and also what you said earlier about morale. And I think those are often connected. It's easy for us to think about an architect coming in and looking for issues about the technology. \"Oh, we have bottlenecks in this part of the system. Oh no, the database is really slow, or we've got performance issues,\" or whatever else. And it's easy to think, \"oh, well, the managers are going to deal with whether or not the employees are disgruntled or not.\" But why are they disgruntled sometimes has technical impact, right? There's something about how the system is constructed that makes it really hard for them to do their jobs. Maybe their coupling is too high with another team or there's a architectural issue or maybe, maybe it's, you know, the build takes too long. And so they're getting bored. They're frustrated."
+    ],
+    [
+      77,
+      "00:23:05",
+      "Allan Stewart",
+      "They can't get their deliveries out when they want them to do, right? Like, there could be those things that are happening that is affecting the morale, is affecting the ability of the team to work effectively, that aren't about whether they're happy or that their salary is where they want it, but are just strict technical items that are affecting the teams. Yeah."
+    ],
+    [
+      77,
+      "00:24:29",
+      "Dave Adsit",
+      "A software architect has a huge impact on the, how habitable the software system is for the individual developers. Now, which tools did you, which tools did you choose or which tools did your predecessor choose? Are, are these, have we created a system that's easy to work in or a system that's very painful to work in? Have we, you know, overcommitted to a technical rewrite or refactor? How are we 18 months into our enterprise data modeling exercise? And no one wants to have even one more conversation about the definition of a user. Right. So all of those things are become very important around, you know, getting to know all of the right people."
+    ],
+    [
+      77,
+      "00:24:29",
+      "Dave Adsit",
+      "And you're going to be looking at, like we said, if you're a leader, you're probably looking at the other leaders, getting to know the other leaders, the technical leads or the architectural leads, if you're a manager and vice versa. But you also need to get to know the business. And I think this is critical for both architecture and management, is understand the financials and the goals of the company and what they're hoping to do with the product. I think we need to understand the go-to-market strategy. I think we need to understand business growth and business health because everything we do fits inside that. We're making decisions that can have a huge impact on the financial health of the company."
+    ],
+    [
+      77,
+      "00:24:29",
+      "Dave Adsit",
+      "Are we committing to spend something, you know, a bunch of money on a tool that would make one aspect of the system easier to work in, but would also have an adverse effect on our ability to do other things as a business? Or are we building software that's in alignment with what the business's actual goals are? I think it's important to take an opportunity to dive into the customer and the customer demographics. Do we have a bunch of small companies? Are our customers a bunch of small companies? Are they a handful of large companies? All of these things affect how we architect systems and how we build the teams to build the software. Yeah."
+    ],
+    [
+      77,
+      "00:26:48",
+      "Allan Stewart",
+      "And there's a lot of domain things that you'll need to understand so that you can help provide the right services to the business. It's easy sometimes to think, \"oh, well, we are going to obviously want the same kinds of things that I have experienced in my past.\" But usually in a new job, there are different constraints. There are different things happening. And so you can't, you're going to apply a lot of your learnings from previous work, but there's going to be some stuff that's different. And so you got to understand the business domain so that it can inform you of, \"oh, well, for this particular business, you know, X is usually really important, but here it's not for some reason, or it's more important than usual,\" just because of the specifics of the context of this company that you're working at."
+    ],
+    [
+      77,
+      "00:27:37",
+      "Dave Adsit",
+      "A couple of concrete examples. I've worked at companies where we have been very aggressive about continuous delivery. We will release five times a day, every day, all year long, except for the two weeks leading up to Black Friday, when we go into a very, very conservative, only do releases that need to be done. Don't put the system at risk because the load is extremely high, et cetera, et cetera. And similar things with companies where we've worked with the education system. It's like, you can do continuous delivery all year long, but please don't make any changes between August and October because every school is onboarding all of their new students. And if anything bad happens during that time, we'll get a black eye. The school will get a black eye. Everything just gets miserable. So we put extra rigor in place during that period of time."
+    ],
+    [
+      77,
+      "00:27:37",
+      "Dave Adsit",
+      "So those are things that you're going to learn by getting to know the customer and the business and the go-to-market strategy. Those are going to be some opportunities for you to go deep on business strategy and business health, as opposed to always pushing forward on the technical side."
+    ],
+    [
+      77,
+      "00:28:53",
+      "Allan Stewart",
+      "It reminds me of a couple different experiences that I've had in new jobs or at least new roles. So one of the times that I worked as an architect, I had already been working at the company and then I moved into an architecture role. And even though I had several years of experience working with that company and knew a lot of the people, things changed significantly when I changed my role. What was expected of me, what people I was working with, what the needs were, were very different with the different role. Another time I was working at a company as an architect. And in this case, I'm kind of torn. I feel like I didn't do as good a job as I could have in my first 90 days because the company was big and there was a lot of politics going on."
+    ],
+    [
+      77,
+      "00:28:53",
+      "Allan Stewart",
+      "So the technical aspects I dove right into and everyone was very happy with the work that I was doing. But so that kind of tactical level was fine, but the strategic level wasn't working out. It was very hard to get over some of the political issues that were happening. And so what I was, even though the company wanted what I could help them with, they weren't actually ready to proceed with it. And so I was kind of spinning my wheels and eventually quit that company because although they liked what I was doing, I didn't feel like I was getting anywhere. And I didn't feel like I was able to contribute at the level that would be satisfying for me."
+    ],
+    [
+      77,
+      "00:30:30",
+      "Dave Adsit",
+      "Yeah. It's, it's interesting when you've worked in the industry for a long time, you've likely worked at a bunch of different places and had experiences like that, where you realize something's, there's something mismatched here. That first 90 days is a good time to learn that. But also, you know, like your experience where you had to get to know a whole bunch of new people and new teams and new ways of working. I remember, you know, I've had similar experiences where it's like, okay, the team that I work with, we do everything this way and I'm really comfortable with it. And then I get promoted to an architecture role and I now have to go figure out, well, how do the other teams do the same kind of thing? And it can often be quite different."
+    ],
+    [
+      77,
+      "00:30:30",
+      "Dave Adsit",
+      "Like, you would think overall, we have the same SDLC for this whole department, but the way the team I came from executes on that SDLC is, you know, we do multiple releases a day, very small batch, whatever, whatever. The way the other team works is that they do one or two releases a week, both within the overall SDLC, but larger batches on one side versus the other. And now I have to figure out how do I support multiple strategies within one thing, or is this an opportunity where I need to be doing deeper training? So again, it comes down to getting familiar with the way the different parts of the system work, how those parts of the system support the business as a whole, and getting to know all of the people that are relevant to your role."
+    ],
+    [
+      77,
+      "00:30:30",
+      "Dave Adsit",
+      "So if we switch gears and focus more on engineers, individual contributor engineers, and maybe architects a little bit, it is critical to get to know the code. You probably don't want your manager in your code every day, but you're going to be in the code every day and you're going to have to understand it, understand the architecture, understand the patterns, figure out how to inhabit that code base so that you can improve it, enhance it, you know, do your actual job, which is build new features and debug problems that have been introduced probably by somebody else, certainly not by you."
+    ],
+    [
+      77,
+      "00:32:47",
+      "Allan Stewart",
+      "Yeah, there's, like, a whole landscape there of what does the code look like? How many different languages are in use? What technologies do you need to know? What is the idiomatic way to write code for this company? There's all kinds of things that you need to be able to get to know so you know where the pitfalls are inside of the code base. So this bit of code seems fine on the surface, but actually there be dragons lurking underneath. There's a lot of those kinds of things that you need to be able to get to know. And it's not always easy. Some specific things that I have done to get to know code. That's always helpful."
+    ],
+    [
+      77,
+      "00:32:47",
+      "Allan Stewart",
+      "That's a good place to start in a new role regardless and see, \"hey, what do we have as far as onboarding?\" And then, of course, asking questions like we talked about before. But other things I like, pair programming with somebody. It's like, \"hey, let me help you with the thing that you're doing so that I can learn and ask a bunch of questions about how the system works,\" rather than being given my own task that I don't know how to complete and I'll have to bother somebody else with. Drawing the system. There's exercises that I really enjoy, especially if you can get your team to do it with you, where you draw out your understanding of the system. What's there? What is important?"
+    ],
+    [
+      77,
+      "00:32:47",
+      "Allan Stewart",
+      "It can be very revealing to see what people draw on a whiteboard when asked, \"can you make a picture of this system?\" Are they showing, like, deployment models and where your cloud provider boundaries are and how many VMs or Docker images are running or what the Kubernetes platform control plane looks like? You know, like, if they draw that or if they draw something that is more related to the domain, if they draw something that is related to how messages are passed in the system, right? You can learn a lot from those kinds of exercises."
+    ],
+    [
+      77,
+      "00:35:02",
+      "Dave Adsit",
+      "Well, and then you can go, go to your daily standup with your team or whatever ritual they have and figure out what tasks you can pick up as a new person. Hopefully they assign you things that are not terribly hard, or they assign you, hopefully, ideally somebody to pair program with, to work on those. You can look at the code that's being contributed by members of your team and look at the commits or look at the PRs and get a feel for how is the team collaboratively changing this code base and then just dive in. Now, I've had mixed experiences with this."
+    ],
+    [
+      77,
+      "00:35:02",
+      "Dave Adsit",
+      "One of the companies that I worked for in the past said, \"here's the source control, just go spend the next few days learning the code base,\" which is kind of like saying, \"here's all the data, go spend the next few days learning the economy.\" I didn't think that that was a super helpful strategy because I didn't really have any context or theory of how the code works or what patterns are in place or how it's supposed to actually be operating. But you do have to get into the code. You have to ideally get into the code with a goal in mind so that you can figure out something about the code base and how to make it do something that you have been assigned or working on with somebody. I want to touch on the onboarding documentation a little bit."
+    ],
+    [
+      77,
+      "00:35:02",
+      "Dave Adsit",
+      "I think there's a strategy that I've heard in use at a handful of startups that I think is super critical. And it's super powerful, really, which is they use an onboarding wiki that says, welcome to the team, so-and-so. And that would be you as the new person, the new so-and-so on the team. And then it has all the stuff that you need to get started, how to check out the code, how to install all the tools, how to, you know, meet with the members of the team, who you need to get to know, et cetera, et cetera, et cetera. And then the very last step is to go talk to the person in HR and find out who the next person being onboarded onto the team will be, and then update the wiki with a welcome message for that new person."
+    ],
+    [
+      77,
+      "00:35:02",
+      "Dave Adsit",
+      "And I heard about that at a conference that I went to years ago, and I feel like that is a super powerful strategy for helping someone orient to all of the things that have to be done as a new member of the team."
+    ],
+    [
+      77,
+      "00:37:26",
+      "Allan Stewart",
+      "It's also really nice for helping the rest of the team recognize what things are not obvious, because when you've been at a place for a long time, you tend to forget about certain details. That's like, \"oh, well, we just always do it this way. Cause remember that big meeting? Oh, you weren't here for that big meeting.\" Right. Right. And so if you can contribute, I mean, more than even just writing, you know, \"welcome to the team,\" you know, Jim or Jane or whoever's next, but, but saying, \"hey, this thing tripped me up. I found out how to make it right. And then this is what you need to do.\" Yeah."
+    ],
+    [
+      77,
+      "00:38:07",
+      "Dave Adsit",
+      "Contribute to the, contribute to the documentation, the new employee documentation, because you are going to find every gap because you are the new employee right now. And so everything that's non-obvious or, you know, caused you grief or made you sit there scratching your head for a half hour before you went and asked somebody, you can write those things down. So if you keep, like, a log of what you did to onboard, you can make the next person's life a lot better and you can be their hero because you helped make their life better. That's one of the reasons why I like the idea of a wiki is that anybody on the team can edit it whenever anything changes. The stakes are very low for editing a team level wiki. One of the companies that I onboarded at, we were in a low level emergency."
+    ],
+    [
+      77,
+      "00:38:07",
+      "Dave Adsit",
+      "The day I started, they had been trying to release the software for over a week and it took us an additional week to finally get it up and running effectively and correctly because we didn't have very good systems in place for deploying updates into our production environment. And, you know, every day we had tried to do a release and then done a rollback and then tried to, you know, make some config changes in prod and people were just on production servers, messing with stuff, trying to get things running and not having any luck. It was a very, it was a stressful way to join a new team, you know, having it be basically this low level ongoing emergency slash incident type of scenario. And I made sure that the next"
+    ],
+    [
+      77,
+      "00:39:36",
+      "Allan Stewart",
+      "person who onboarded did not experience the same thing. Getting to know the code. I think about the importance of understanding the directionality of the code, like, where are things going? Where, where are we moving to? One of the jobs that I started working at, they were doing a technology migration. And so I needed to know about the old technology and the new one that we were transferring to and how can I help participate in making this happen. It would be very easy in some cases to see that there's still a lot of the system running in the old way and say, \"oh, well, I'm just going to do it the old way because it's already there. It's easy,\" but I'm not at that point contributing to making it better for the longterm."
+    ],
+    [
+      77,
+      "00:39:36",
+      "Allan Stewart",
+      "And so understanding what direction things are going, so you're not accidentally moving things laterally or worse backwards, can, can be very important. The other thing that I think about is just from other experiences, getting started a job. If you can get to know the code and see some of those pain points, you can make a big difference. There was one time where I was brought in specifically to make some code changes to the system at more of a foundational layer. And so I didn't end up doing any product work for a while. And so the product manager eventually told me, he's like, \"when you first started, I didn't think that you were getting anything done. It seemed all super unproductive.\" But later started seeing the effects of what I was doing. And he was very happy with the, with the outcome of it."
+    ],
+    [
+      77,
+      "00:39:36",
+      "Allan Stewart",
+      "And it worked out because I knew, I knew what my role on the team was and what I needed to be doing and was able to, by getting into the code, digging in and understanding, \"oh, well, these are some problems that are just constant foot guns.\" They're, they're things that we're tripping over all the time. By clearing that path, making it clean, we were able to go a lot faster. Yeah."
+    ],
+    [
+      77,
+      "00:41:44",
+      "Dave Adsit",
+      "There was a lot of stability and reliability as well as just general consistency issues that once resolved, the entire team became more effective. So at the end of the day, most people are not starting new jobs, right? So how is any of this relevant? Why would anybody who's not starting a new job care about what you do in your first 90 days? And the first thing that comes to mind for me is we've all been the new person on the team and we want to make, we want to help that person have a good experience being part of our team. And presumably we interviewed them. They've come through a process and we're, you know, we selected them and we want them to be there helping us. So let's make their life better."
+    ],
+    [
+      77,
+      "00:41:44",
+      "Dave Adsit",
+      "Let's make their experience good so that they continue to stay with us and can, and can, can thrive and improve the quality of our productivity and our output and all of the things, all the reasons why we hired somebody onto the team anyway."
+    ],
+    [
+      77,
+      "00:42:39",
+      "Allan Stewart",
+      "Related to that, I feel like one of the worst things that you can do for a new person is just to throw them a task, maybe in your Jira or whatever your work tracking thing is, and then just hope that they figure it out or that their LLM will teach them what they need to know. I remember back many years ago, I was starting at a company and I was given an unclear task on some kind of complex code and everybody else was too busy to help. And so I felt very ineffective as I kind of slowly plotted my way along. Eventually, I figured things out and things worked out, but it was kind of doubly bad in that experience because where I was working was a client company for the company I actually worked for."
+    ],
+    [
+      77,
+      "00:42:39",
+      "Allan Stewart",
+      "And I was new to that company as well and didn't have any context for what my relationship should be like with the client versus my company and how all that was supposed to work. And so, you know, just throwing, throwing people in and assuming that they will sink or swim, it can sometimes work, but it's very difficult and it's very obnoxious for the person, even if they do know how to swim. So we can help people as they're starting a new job or another thing that I mentioned before, things change. You might get a new role. So essentially a new job at the same company that you already worked at, similar to what I had mentioned before. But also it could just be changes to the team. It could be changes that happen around a new product or a new technology that comes along."
+    ],
+    [
+      77,
+      "00:42:39",
+      "Allan Stewart",
+      "And all of a sudden you're back into that first 90 day scenario where you have to go back to observing, go back to thinking about, \"hey, I am new to this situation,\" even if it's not new to this job, and figure out how can I take these same concepts and apply them now to help me navigate the change. Yeah."
+    ],
+    [
+      77,
+      "00:44:54",
+      "Dave Adsit",
+      "I mean, lots of, there's a lot of change that happens in a lot of organizations all the time. And, you know, we, we've talked before about the concepts in Fearless Change and how to manage change effectively inside your organization, whether that's rapid change or slow change or whatever. And, and you can find yourself in a new role and a new team and a new product, and you're reorienting yourself to the new situation. And a lot of these same concepts apply. You may, you know, you're getting to know new people that you haven't worked with before. You're getting to know a new product that you haven't worked on before. All of these things can can apply, and and so you may have a lower lower barrier to of knowledge, right?"
+    ],
+    [
+      77,
+      "00:44:54",
+      "Dave Adsit",
+      "There's less to learn because you still have the same employer and the same payroll and you're in the same industry, right? Or maybe not. Maybe you have the same, you're working at the same company and you've decided to move into an adjacency, and so everything is new. You know, you, you're, like, working on a new product line that is, you know, a shift from what your company has been doing and you're all figuring it out together. And so a lot of learning has to happen very quickly. I think at the end of the day, the primary concept here is that you have to be in a space where you are ready to learn and you are learning as you are onboarding, as things are changing inside of your role."
     ]
   ]
 }
