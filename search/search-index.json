@@ -932,7 +932,8 @@
       "date": "2025-09-05",
       "summary": "Have you ever been to a conference where you felt like the most useful part was the 'hallway track' where you got to talk with other people between sessions? Open Space Technology builds on this idea, providing the scaffolding needed for attendees to create a custom event. Special guests Mike Clement, Will Munn, and Amy Dredge join us to talk about the principles, admonition, and law of Open Space. Understanding these concepts can help you get more out of your next Open Space conference, or help you to build a dynamic event of your own.",
       "themes": [
-        "Communities and events"
+        "Communities and events",
+        "Meetings and facilitation"
       ],
       "references": [
         "A Brief User's Guide to Open Space Technology. Harrison Owen.",
@@ -1515,6 +1516,25 @@
       ],
       "references": [
         "Fearless Change. Mary Lynn Manns and Linda Rising."
+      ]
+    },
+    {
+      "slug": "079-purposes-for-meetings",
+      "n": 79,
+      "title": "Purposes for Meetings",
+      "date": "2026-12-26",
+      "summary": "For software developers, meetings can be the bane of our existence. For leaders meetings are often where their work gets done. How can we make sure that our meetings are effective for everyone? In this episode, Allan and Dave talk about purposes for holding meetings and how to align a meeting with the intended purpose. We also cover how to structure meetings, touch on some facilitation points and curating the space, and some tips for avoiding meetings in the first place.",
+      "themes": [
+        "Meetings and facilitation",
+        "Team communication and shared language",
+        "Pairing and mob programming"
+      ],
+      "references": [
+        "Momentum. Mamie Kanfer Stewart and Tai Tsao.",
+        "Robert's Rules of Order. Henry M. Robert.",
+        "Lean Coffee. Jim Benson and Jeremy Lightsmith.",
+        "A Brief User's Guide to Open Space Technology. Harrison Owen.",
+        "Death by Meeting. Patrick Lencioni."
       ]
     }
   ],
@@ -42798,6 +42818,396 @@
       "00:44:54",
       "Dave Adsit",
       "There's less to learn because you still have the same employer and the same payroll and you're in the same industry, right? Or maybe not. Maybe you have the same, you're working at the same company and you've decided to move into an adjacency, and so everything is new. You know, you, you're, like, working on a new product line that is, you know, a shift from what your company has been doing and you're all figuring it out together. And so a lot of learning has to happen very quickly. I think at the end of the day, the primary concept here is that you have to be in a space where you are ready to learn and you are learning as you are onboarding, as things are changing inside of your role."
+    ],
+    [
+      78,
+      "00:00:18",
+      "Allan Stewart",
+      "Welcome to the Crafting Code Podcast, where we discuss the importance of doing the right thing, at the right time, with the right tools. I'm Allan Stewart, a software architect, and lately I've been thinking about the differences between people who can play music by ear and those who play by reading music and the intersection of those sets."
+    ],
+    [
+      78,
+      "00:00:35",
+      "Dave Adsit",
+      "I'm Dave Adsit, an engineering leader, and recently I have been thinking a lot about the dual challenges of onboarding and communication in a fully distributed team, and probably also the intersection of those sets."
+    ],
+    [
+      78,
+      "00:00:49",
+      "Allan Stewart",
+      "Our topic for this episode is purposes for meetings. In software development, meetings abound. There's a lot of things that need to be discussed. And as a form of knowledge work, a lot of it is ideas. A lot of it is conceptual or abstract. And we need time to communicate these things. Plus, there's, like, a bunch of business processes and things. So, there's lots and lots of meetings in our world. And some of them are good and some of them are not very good."
+    ],
+    [
+      78,
+      "00:01:24",
+      "Dave Adsit",
+      "That's definitely the case. I will say that as an engineering leader and manager for the last several years, the number one complaint that I hear from software developers is, \"we are spending too much time in meetings.\" And that is the case, whether those people are working or spending 12, 15 hours a week in meetings or two to three hours a week in meetings. It's always the same complaint. And in my head, I've come to translate that to, \"I am asked to go to meetings that are not very effective and don't move the needle on the thing that I'm responsible for.\" Yeah."
+    ],
+    [
+      78,
+      "00:02:02",
+      "Allan Stewart",
+      "I have definitely found that when a meeting is good and it feels productive and I'm engaged in it, I don't really mind. And it feels like work. And the ones that aren't that way are just a thing that I am sitting there for."
+    ],
+    [
+      78,
+      "00:02:19",
+      "Dave Adsit",
+      "They feel like a different type of work, the kind of work that is wasteful."
+    ],
+    [
+      78,
+      "00:02:23",
+      "Allan Stewart",
+      "Right. Told me about a book he had read called Momentum, creating effective, engaging, and enjoyable meetings. And it has six reasons for holding a meeting. And as I've thought about these different reasons, we'll discuss them. The meetings that I've been in that are good seem to align to these kinds of ideas. There are six different reasons. I'll list them off and then we'll go through them. Decide, ideate, produce, plan, align, and connect. Yeah."
+    ],
+    [
+      78,
+      "00:03:01",
+      "Dave Adsit",
+      "So, the first one is decide. This is when we hold a meeting specifically to make one or more decisions. And success in this kind of meeting means that participants leave with a clear shared understanding of what was decided and hopefully why it was decided."
+    ],
+    [
+      78,
+      "00:03:20",
+      "Allan Stewart",
+      "Ideate is like your brainstorming style of meeting. The whole idea is to expand our ideas, right? We're not converging on something because that's what you do when you decide. The ideate is the opposite. You're expanding out, diverging with new ideas, and you're not necessarily trying to narrow down to something, but you're giving yourself more options to choose from later."
+    ],
+    [
+      78,
+      "00:03:51",
+      "Dave Adsit",
+      "Produce is a working session where the group actually sits down and creates or advances a deliverable together. So, it could be writing a document, building something, editing, rather than just discussing something. A couple of the things that I put into this category are pair programming, mob programming, or some other group work activity where we are producing something that we are going to either deliver or use later."
+    ],
+    [
+      78,
+      "00:04:20",
+      "Allan Stewart",
+      "Right. Because at some point, a meeting is more than one person got together could be considered a meeting. The next one is plan. And it's got a little bit of overlap with produce, but in plan, it's all focused on your strategy, right? What are the next steps? What are you going to be doing? How do you communicate that to other people? How do you get all the people engaged so that you can achieve some kind of outcome, right? Because the plan differs from something you produce in that it's not the end goal."
+    ],
+    [
+      78,
+      "00:04:59",
+      "Dave Adsit",
+      "Next up is align, which gets everyone to a shared understanding of complex or evolving information. So, the team is working from the same picture of reality. In other words, we want everybody to be moving the same direction when we align."
+    ],
+    [
+      78,
+      "00:05:16",
+      "Allan Stewart",
+      "And the final one, connect, is all about interpersonal engagement, right? This is building a relationship with other members of your team or rapport with a client or something like that, rather than trying to get a specific goal done or task completed."
+    ],
+    [
+      78,
+      "00:05:36",
+      "Dave Adsit",
+      "Okay. So, all of these types of meetings can be extremely valuable, and we need all of them at different times as we are working in organizations with other people. And so, you know, when I think about the meetings that I've been in that are effective and feel like they're productive and moving us closer to a target, they fit into one of those categories. And occasionally, they'll start as one and then move into the other. Maybe we decide and then align, or we connect and then we produce. Those types of things can happen. But a meeting should have one of these purposes. And bad meetings are when they don't have any of these purposes. I'm going to bring up every engineer's favorite meeting to hate, which is the status meeting. Status is not a good meeting. Status does not help us plan or align or produce."
+    ],
+    [
+      78,
+      "00:05:36",
+      "Dave Adsit",
+      "It doesn't help us ideate or decide or connect, unless we're connecting over our dislike of attending status meetings. Status, as I like to say, and I think I might have also gotten this from Mike, status is not a meeting. Status is something that should be available at all times to all stakeholders so that they can go look it up when they need to know it."
+    ],
+    [
+      78,
+      "00:06:56",
+      "Allan Stewart",
+      "Right. It's the old \"this could have been an email\" kind of situation. And I can almost see people saying, \"well, but these status meetings are important for alignment and the leader needs to know what's going on.\" And my response to that is, it's too one directional. It's all for the benefit of a couple, usually a leader or stakeholder who didn't know what was going on. And now they do know and nobody else got any value out of the meeting."
+    ],
+    [
+      78,
+      "00:07:29",
+      "Dave Adsit",
+      "Yeah. So, if we have properly ideated and decided and planned and aligned to the plan, there's no reason to have a separate meeting to share the status of the plan."
+    ],
+    [
+      78,
+      "00:07:42",
+      "Allan Stewart",
+      "And these different reasons might need different types of meetings, right? You mentioned that some meetings might try to tackle more than one reason. I have found that it's a good idea to try and limit that to a degree. And different kinds of meetings, like, some of them are kind of mutually exclusive, right? So, one I think about is a town hall style or company all hands meeting. Those are often about alignment as far as, \"hey, this is what the company is doing. We're sharing information. We're getting everybody to march in the same direction.\" But it's often too big of a forum to try to do some of these other things, right? Like, it's not a great ideation setting."
+    ],
+    [
+      78,
+      "00:07:42",
+      "Allan Stewart",
+      "You don't want to have a whole bunch of people in the same auditorium room or, you know, there's 70 people all on Zoom and you're trying to brainstorm ideas. It's just, it's not effective. And typically, it doesn't let participants connect with each other, especially if you're virtual. But even in in-person meetings, I guess you could do some connection as you sit next to one of your friends or coworkers and whisper snarky remarks during the presentation. But not quite the same level of connect that I think is desired."
+    ],
+    [
+      78,
+      "00:09:12",
+      "Dave Adsit",
+      "I would definitely say that's not the purpose of the meeting. And in fact, you're likely to get called out for that behavior. I can't imagine a CEO getting everybody together in a company and saying, \"hey, I'm going to stand up here and talk. And I want you all to talk to each other about what I'm saying.\" So, when we want to have good meetings, good meetings require good structure and facilitation. And so, the first thing that we should know is, what is the objective of this meeting, so that we can determine what it takes for this meeting to be successful. If we're looking at these six reasons to get together and meet, what are we trying to do? Are we trying to ideate or decide?"
+    ],
+    [
+      78,
+      "00:09:12",
+      "Dave Adsit",
+      "It's critical that we know that going in, because if some people think we're ideating and some people think we're deciding, we're going to have a very contentious meeting. The ideators are going to keep throwing up additional potential solutions, and the deciders are going to try to get this meeting done so that we can go execute. And that will not understanding the type of meeting, the purpose of the meeting, or what the exit criteria are for the meeting are going to create some real problems in effectively participating in the meeting and especially in facilitating the meeting. Ideally, you're going to have some level of facilitation for, \"okay, everybody, this is the purpose,\" et cetera."
+    ],
+    [
+      78,
+      "00:10:41",
+      "Allan Stewart",
+      "Yeah. I've been in some meetings where I've been told afterward by the leader that their goal was to help everyone connect. And they just wanted everyone to have a feeling of \"we're in this together and we're working together,\" but the meeting didn't fit with that. Like, it was mostly alignment, and people were being talked at or, um, or somebody was hogging the floor or something. So, like, it wasn't actually meeting the goal because the meeting wasn't structured in a way that, that would make that possible. And it all started with not knowing the objective, like, it wasn't communicated. Nobody knew that that was the intent."
+    ],
+    [
+      78,
+      "00:11:23",
+      "Dave Adsit",
+      "And then the next thing is that meetings should start on time and end on time, if not early. And this actually exacerbates the idea that people will feel like the meeting is a waste of time. If it runs long and they already didn't want to be there, then the resentment for the meeting and its host will escalate. But another thing is, is that a meeting not starting on time or ending on time is often a sign that you don't actually know what the meeting is for, and you don't have good exit criteria defined for this particular meeting. If we're having a meeting to decide, once we reach a decision, we can adjourn. If we are meeting to plan, once we have produced a plan, we can adjourn."
+    ],
+    [
+      78,
+      "00:12:11",
+      "Allan Stewart",
+      "Or sometimes I've noticed a lot of meetings like this, where they just keep going on, even after you've decided on the thing, it's just trying to cover too much or it wasn't understood clearly enough. It's like, \"oh, well, as long as we're all here, let's just keep going.\" And it has diminishing returns. It's less effective. And honestly, it just doesn't feel very professional when people are, you come in and the meeting doesn't start on time. You know, some people are late. You have to repeat a bunch of information to somebody who couldn't be bothered to make it on time, right? Like, those kinds of things, they hurt the morale of the people who are there in the"
+    ],
+    [
+      78,
+      "00:12:58",
+      "Dave Adsit",
+      "meeting. I will agree with that as the general case, but I have also worked in organizations that have a culture around meetings starting five minutes late, where the first five minutes is everybody just getting together and connecting. There was an implicit pre-meeting for five minutes that was about connection. And the actual meeting always started five minutes after the posted time. So, people who didn't want to connect would just show up five minutes late, right in time for the meeting to start. There you go. And so that is a potential alternate company culture that you could have. It's often more effective overall if your meeting culture is more tight than that, more targeted to purpose and defining the purpose, defining the exit criteria, et cetera."
+    ],
+    [
+      78,
+      "00:13:47",
+      "Allan Stewart",
+      "Yeah. And of course, there's always variation, right? The variations of life that always come and prevent things. So, like, you can't always be exactly on time for meetings, but most of the time you ought to be able to make it. And if you end on time, then people can make it to their next meeting. That's right."
+    ],
+    [
+      78,
+      "00:14:06",
+      "Dave Adsit",
+      "Well, the next thing that we need for a meeting is notice, so that people can actually know what to expect and how to prepare. Most people aren't able to contribute off the cuff or without any kind of planning or forethought into what the topic or theme or purpose of the meeting is. And we don't want to leave people surprised in a business setting. If surprises come up, they should come up through the process of ideation and decision-making and alignment, perhaps, but not in the, \"what even is this meeting about and why?\""
+    ],
+    [
+      78,
+      "00:14:38",
+      "Allan Stewart",
+      "Yeah. Well, and surprises can backfire too, because sometimes people want to keep something a secret because this is going to be the grand reveal and they're excited about it. And now it is the meeting where we unveil, you know, whatever it is, the new program, the new benefit that everyone's going to get, or, you know, the name of, you know, the new brand, name or whatever it is. And oftentimes, these, the people who come to attend the unveiling aren't nearly so excited about it as the people who have spent a lot of time knowing and understanding what it's on about."
+    ],
+    [
+      78,
+      "00:15:19",
+      "Dave Adsit",
+      "Well, and the thing that I like to think about is that often when we try to do a surprise in a work setting, the intent is to make a big splash. And in the imagination of the person who wants to make a big splash, this is a high dive into the pool as a cannonball. I'm going to cannonball off of the high dive. And it's going to make a big splash and everybody's going to think it's phenomenal and it was so fun. And look at that. That was so cool. And often what happens is the high dive belly flop, which just leaves everybody red and stinging."
+    ],
+    [
+      78,
+      "00:15:55",
+      "Allan Stewart",
+      "Another thing for structuring and facilitating meetings to make them good is some kind of an agenda. And for some kinds of meetings, this ought to be predefined, right? Like, there are different levels of formality and that extends to agendas, right? Not every meeting has to begin with the minutes of the last meeting and making motions and all of those things that you might see in a very formal setting. But it goes along with letting people know what to expect, right? Did they know what kind of meeting they were coming to? Did they know what things we're going to talk about? Maybe in some cases, what things we're explicitly not going to be talking about so that there's not confusion. And we can create these on the fly, right? So, sometimes in advance, you prepare it. Sometimes you create it dynamically, right?"
+    ],
+    [
+      78,
+      "00:15:55",
+      "Allan Stewart",
+      "Lean Coffee and Open Space are both different ways of doing this kind of on the fly generation of an agenda that helps everybody understand what's going on and when they need to participate in different things. And at the very least, it communicates the intent. It's like, \"hey, what are we doing with this meeting? What should you be expecting?\""
+    ],
+    [
+      78,
+      "00:17:15",
+      "Dave Adsit",
+      "Right. And just speaking a little bit to agendas, I actually have a meeting that I attend on a regular basis that is officially run under Robert's Rules of Order. And the very first motion of every meeting is to suspend Robert's Rules of Order for the duration of the meeting because nobody wants to do that. Uh, so we always suspend and then the next meeting, somebody reads the minutes and then somebody else suspends Robert's Rules of Order so that we can actually have a conversation like humans. Um, and yeah, that's, that is part of the agenda. Right. And I think that one of the things when we speak of agendas, I think that an agenda should be sent out ahead of time so that people know, especially if you're doing something like Lean Coffee, \"hey, we're going to have this ideation meeting about this thing."
+    ],
+    [
+      78,
+      "00:17:15",
+      "Dave Adsit",
+      "And here is the topic. And we're going to run it Lean Coffee style.\" Then people who have participated in Lean Coffee. No, I have to come with ideas about this that I can contribute. If I come to this meeting unprepared and just sit there, I'm not going to get anything out of it. And other people are not going to get the benefit of me participating either. So, letting people know the agenda ahead of time, even in a dynamic creation style, is"
+    ],
+    [
+      78,
+      "00:18:32",
+      "Allan Stewart",
+      "phenomenal. Yeah. Yeah. Otherwise, they'll show up not knowing that they needed to be prepared. They have to help build the meeting. And now, now you've caught them off guard and they don't, they may not have something meaningful to contribute until, you know, 20 minutes after the meeting where, like, \"oh, if only I'd known.\" Letting people participate in meetings, I think is really important too. There are some times of meetings where it's more one directional and the participation is that they are listening, but those are not particularly engaging on the whole. You know, most, most meetings are not as engaging as a video game or a movie. And so, letting people participate in other ways is, is nice, right? Many meetings are discussions. And so, you're participating verbally, but there's some cautions there, right? Some people can really dominate a meeting, right?"
+    ],
+    [
+      78,
+      "00:18:32",
+      "Allan Stewart",
+      "There's some people who speak up a lot or they're particularly loud. And there's others who don't have the chance to jump in. Some people need to think about what they want to say before they actually vocalize it. And if you're too quick to jump in and continue the conversation or change the topic, they get missed out and what they had to contribute might go unsaid. And verbal conversations are also much more difficult to do in a remote meeting, right? So, if you're doing this as a virtual meeting, you can't really have much crosstalk without it just degenerating into complete confusion. As opposed to in person, you might be able to have a little side conversation, but even then, you kind of have to be careful of those because they bifurcate the meeting."
+    ],
+    [
+      78,
+      "00:20:21",
+      "Dave Adsit",
+      "This is where good facilitation becomes critical to the success of your meeting. You need a good, experienced facilitator to put a pause on the person who talks too much and call for the people who are being quiet to participate. There's a lot of facilitation techniques that can be used to encourage better participation from all of the attendees. And a good facilitator will know about and have practiced those. And definitely, facilitation is critical in a remote meeting. And I find that people will tend to defer to the person who hosted the meeting to be the facilitator. But just because you scheduled it and are the person who called the meeting doesn't mean you have to facilitate. Sometimes it's hard to facilitate and contribute or participate."
+    ],
+    [
+      78,
+      "00:20:21",
+      "Dave Adsit",
+      "And so we might ask someone else to facilitate the meeting for us so that we can participate as one of the contributors."
+    ],
+    [
+      78,
+      "00:21:24",
+      "Allan Stewart",
+      "I also like finding other ways for participation. For example, if everybody can contribute by writing something down, that can be helpful for people who struggle to get their word in edgewise. But if everybody is given some sticky notes and they all can write something down and post it on a board or you can use online or digital boards or like a shared document or something like that, then all of a sudden everybody has an opportunity to participate and not just in one way. We're fanning it out. We're giving additional mechanisms by which people can contribute to the goal of the meeting."
+    ],
+    [
+      78,
+      "00:22:06",
+      "Dave Adsit",
+      "Well, I think it's important to be clear that it is okay to put constraints on how people participate in a meeting. I've been in a retrospective type meeting before for a large group where one of the rules we set was, \"you cannot respond to someone else's contribution in this phase of the meeting.\" So, everybody goes around and shares their thing, which they had actually previously written down, right? Everybody writes for a minute and then stands up and you go around the circle and everyone shares what they've written. And there's no crosstalk or responses accepted during that part of the meeting because we might have 50 people that we need to get through. And if each person turns into a two-minute discussion about the thing they wrote down, well, that's now 100 minutes and we didn't allocate that much time for the meeting."
+    ],
+    [
+      78,
+      "00:22:57",
+      "Allan Stewart",
+      "Right. Or you intentionally or accidentally jumped down somebody's throat and say, this was a retrospective and I got up and I want to say about what my experience was and how I felt about it. Somebody else gets defensive."
+    ],
+    [
+      78,
+      "00:23:14",
+      "Dave Adsit",
+      "\"Oh, but I got to tell you how you didn't interpret it right.\" Exactly. The last thing that's important to decide or determine and share about a meeting is, what is the cadence? Is this going to be a one-off? Is this going to be a weekly or monthly meeting? Are we going to meet every single day? Whatever the cadence is, it should be clear to the participants when they accept the invite to the meeting."
+    ],
+    [
+      78,
+      "00:23:41",
+      "Allan Stewart",
+      "And going along with that, cadence provides a really powerful way for everybody to know that this is what's happening. Let's just do it and not try to reschedule things all the time, especially for recurring meetings. If they happen often enough, you've got a good cadence for it. Then there's no reason to try to reschedule it every week because, you know, \"oh, well, you know, so-and-so is not here today. Next week, you know, Jim won't be here and Sarah's gone next week.\" And pretty soon, you're just never going to have a meeting because coordinating the schedules of one person, let alone two people, is incredibly difficult. And so, I think it's very important to stick to a cadence. I would rather go into a meeting that has a cadence a little bit more often than we really need."
+    ],
+    [
+      78,
+      "00:23:41",
+      "Allan Stewart",
+      "And the meeting is short to the point it gets done. Maybe it even gets canceled day of. Maybe everybody comes, they show up to the meeting and we say, \"oh, yeah, actually, I think we're done.\" And then I would much rather have that be the norm than always trying to juggle the calendar. And then people miss it because they didn't realize it had got moved again."
+    ],
+    [
+      78,
+      "00:24:58",
+      "Dave Adsit",
+      "Well, and if you've tried to schedule a meeting with more than five people in a busy organization, you will notice that it can take a week or two or three until you get far enough out on the calendar that there is time available for all of the people. And that's often, if you're trying to do a decision meeting or a planning meeting, that's not a timely way to run that meeting. You often need it to happen sooner. I've been in meetings where we tried to schedule it ad hoc every time we thought we needed it. And then we, and we struggled and struggled and struggled and struggled. And then we went to a regular cadence of weekly for the meeting. And about once a month, the first item of business was to say, \"does anybody have anything to discuss in this meeting?\" No."
+    ],
+    [
+      78,
+      "00:24:58",
+      "Dave Adsit",
+      "And we'd cancel it and move on. And it took all of the stress out of the meeting and it made the meeting substantially more effective for everyone who had to participate in it. So, those are the things that we need in order to have and facilitate a good meeting. Something else that we need that's not really part of the structure of the meeting, but is important, is the meeting space. If we're meeting in person, do we have the things in the room that we need? Is there a TV on the wall that we can connect a laptop to? Is there a whiteboard? Is there, if it's a large meeting room, is there a microphone so that everyone in the room can hear us? If we're doing some kind of an ideation or planning meeting, do we have sticky notes and Sharpies that work?"
+    ],
+    [
+      78,
+      "00:26:33",
+      "Allan Stewart",
+      "Yeah. I think it's, it's critical for you to go back to the reason for holding the meeting and make sure that the space that you're holding it in can facilitate that kind of meeting, right? Even things like how the physical space is arranged can matter quite a bit. I've been in meetings where just the way that the tables were laid out, we couldn't accomplish what we want. I've always appreciated the joke that if you get any Agilists into a meeting space that they're going to immediately rearrange all of the chairs to make it more effective because it's really important. It's critical to have the physical space arranged in a way that makes it possible for the meeting to be effective. And that extends into virtual spaces as well. Do you have the things that you need virtually, right?"
+    ],
+    [
+      78,
+      "00:26:33",
+      "Allan Stewart",
+      "Is is the meeting software that you're going to use adequate for the kind of meeting that you're going to do? Does it have maybe, like, reactions or the ability to raise your hand? Those kinds of things so that you can understand. Do you have a software that lets you do an online whiteboard? And what expectations do people have? Should should your camera be on? Like, that might depend on the kind of meeting too, right? If this is a broadcast kind of town hall, \"I'm going to tell everybody\" kind of meeting. It's more of a presentation. Well, maybe it doesn't matter if anybody has their camera on except for the presenter."
+    ],
+    [
+      78,
+      "00:26:33",
+      "Allan Stewart",
+      "But if it's supposed to be a discussion or especially if it's going to be a connection meeting where you're trying to get to know the other people and you never see that person's face, well, it's going to be harder for you to make that connection."
+    ],
+    [
+      78,
+      "00:28:31",
+      "Dave Adsit",
+      "I would really struggle to hold a one-on-one with one of my staff if their camera was off the entire time. The communication bandwidth goes down drastically as you move to a video conferencing solution. And then as people turn their cameras off, it goes down even further. And then as you just lose a lot of the subtle communication that we need in a connection type setting. But if we're doing a broadcast, if we're doing a presentation or a training or something, we don't expect the participants to have questions or engage with the content during the presentation. One-way video is fine. Yeah. Webinar style."
+    ],
+    [
+      78,
+      "00:29:15",
+      "Allan Stewart",
+      "And I do think it is important to recognize that there are various reasons that somebody might not put their camera on, right? There are legitimate things going on. It might be as simple as you have a remote company and the meeting is during somebody's lunch hour and they turn off their camera because they want to get something to eat while they're listening. And they don't want to be on camera slurping up their soup or making a mess, whatever it is that they're eating. Helping people understand what's expected of them and in what this space is going to be like. Is this a space where we're really hoping for your contribution and you have your camera on the whole time? Is this a space where, no, it's okay. You can listen and chime in as"
+    ],
+    [
+      78,
+      "00:30:10",
+      "Dave Adsit",
+      "needed. So, as you look at the types of meetings, the reasons for holding a meeting and the things that we've called out as not being a good reason to hold a meeting, it makes me think that there have got to be other ways to avoid meetings. And two that immediately come to mind are signboards and asynchronous communication. So, if we have a common place where we post things, maybe the team has a digital whiteboard that everyone has access to, and anybody can leave a note on there at any time. And anybody can go, everybody knows to go there and look for notes. If they're in the mood to read those notes. That's fantastic. You can avoid a meeting by doing that. You can go into your work tracker and add a comment or set the status appropriately."
+    ],
+    [
+      78,
+      "00:30:10",
+      "Dave Adsit",
+      "When you move something from ready to work on to in progress, that is a clear sign to the team if they want to come and look at that sign, if they're interested in looking at that signal, but it's not worth disrupting other people on the team to say, \"hey, I picked up the next ticket in the queue.\" Maybe that's only relevant to people when they want to go pick up the next ticket of their own. You know, if you're heads down solving a problem and somebody comes in and disrupts you, that can derail hours of mental planning and mental work."
+    ],
+    [
+      78,
+      "00:31:36",
+      "Allan Stewart",
+      "I think repetition is also key for helping avoid meetings. A lot of meetings end up happening because information just wasn't communicated very well. You know, the status, the status meeting came up and we're having it now because other forms of communication failed. Maybe people weren't updating their status on the task board or maybe somebody just didn't know where to look. I found that that is often the case. They'll say, \"oh, well, let's have a status meeting.\" And the correct answer is, \"this is where the status is. We don't need a meeting for it. Here it is.\" And then the next week, when they ask again, you got to remind them because they didn't bookmark it. They lost the link, right?"
+    ],
+    [
+      78,
+      "00:31:36",
+      "Allan Stewart",
+      "You got to figure out those ways of repeating the information in various forms, in various ways, maybe having a document that is kind of like the root place. If you're not sure, go here and we've linked out to all of the other things that you might need because people, they do, they forget. And it's just easy to want to ask for help. It's like, \"hey, somebody just come and tell me,\" but that's often not necessary. You don't actually need a meeting to do that. You just need to repeat the information enough that people get it in their head that this is what's going on."
+    ],
+    [
+      78,
+      "00:33:03",
+      "Dave Adsit",
+      "Yeah, and that's kind of one of the purposes of dashboards and display mechanisms like that, right, is to communicate information passively for people who want to consume it. We've often talked about the architectural pattern in distributed systems of PubSub, where I'm going to publish information and anybody who wants can subscribe to it. That's kind of what your digital blackboard or your work tracker or any of these tools is for, is to help people with that type thing. I published information about the status change of this card. That information is captured here in the work tracker. And anybody who wants to know can go look at the Kanban board in the work tracker and see the status. And you don't need to come ask me, except under very rare conditions, right? \"Hey, the status of this hasn't changed in three weeks. What are you doing?\""
+    ],
+    [
+      78,
+      "00:33:49",
+      "Allan Stewart",
+      "Right. Why hasn't it changed? We're in an anomalous condition. So, we've shared a bunch of ideas about the purposes of meetings and how you structure them and how you can curate the space, maybe even avoid certain kinds of meetings. Let's talk about an example of a common kind of meeting and how it fits into all of these things that we've discussed. And perhaps the most common meeting is the daily standup."
+    ],
+    [
+      78,
+      "00:34:19",
+      "Dave Adsit",
+      "Yeah, this is a meeting that just about every team I've worked with in the last decade or two has had and held regularly. I've even been on teams where we did stand up twice a day, which we can talk about it another time. But stand up meeting is not a status meeting. We've already established that status is not a meeting. So, stand up should not be a status report. When I think about standup meetings, the type of meeting that I think it is, is an alignment meeting. So, the purpose, the reason we hold it at all is to orient everyone on the team to the work that we are doing as a team. And one of the things that I think is really critical is defining the exit criteria."
+    ],
+    [
+      78,
+      "00:34:19",
+      "Dave Adsit",
+      "So, the exit criteria for me for a daily standup meeting is, everyone on the team knows what they're working on and who they are working with. And once you've accomplished that, you can be done with the meeting. You can, your standup meeting can be 15 minutes or it can be three minutes. As long as you don't try to close the meeting before everyone knows what they're working on and who they're working with, it's a good standup meeting. When I think about how do you do a standup meeting, there are a few things that come to mind. There's kind of the novice strategy of doing standup, which is, you go around the room and everybody answers the three questions. What did I do yesterday? What am I doing today? And do I have any blockers? And that's a great place to start."
+    ],
+    [
+      78,
+      "00:34:19",
+      "Dave Adsit",
+      "It is definitely the novice strategy because you will find over time that most of the time, most people will not pay attention until it's their turn to talk. You won't necessarily listen to what your coworkers did yesterday or what they're doing today. And you certainly aren't going to pay attention to their blockers unless you feel like you have responsibility for clearing them, but you will get your answers to the three questions ready mentally so that you can blurt them out quickly and the meeting can be over. So true. I think that a better way of running this meeting is to focus on the work, change the camera angle from the individual workers to the work the team is doing. And this is often called the walk the board method."
+    ],
+    [
+      78,
+      "00:34:19",
+      "Dave Adsit",
+      "You look at your Kanban board and you start on the right, the closest to done, and you walk backwards and you say, \"hey, here's what's newly finished. Here's what's being tested. Here's what's in deployment or in development. And here's what we plan to do after we finish the work that's in progress.\" And focusing on the work makes the meeting a lot more effective and also tends to make it shorter, which means that you accomplish your exit criteria more efficiently, more effectively, and you're able to move on. I think that the expert level of the daily standup meeting is when there is no daily standup meeting."
+    ],
+    [
+      78,
+      "00:34:19",
+      "Dave Adsit",
+      "When your teams are in constant communication and constant collaboration, for example, teams that exclusively do mob or ensemble programming, you may find that there is no reason to have a standup meeting at all because you all worked together on the thing and you all are going to pick up the next thing together. And you all know all of the things that you would communicate about what are we working on and who are we working with? And that's the only purpose of the daily standup meeting. I have seen teams that mob consistently who still try to hold a daily standup meeting. And I've noticed that it turns into a status reporting meeting for people who are not participating in the mob."
+    ],
+    [
+      78,
+      "00:38:02",
+      "Allan Stewart",
+      "Right. And it's not that the meeting didn't happen or the purpose or elements of the meeting didn't happen. It's just that it was always happening, right? It's like getting rid of your retrospective by having a continuous retrospective because you're just, everybody always knows what the status is. Depending on your team, another thing that you can incorporate into a daily meeting is that element of connection, especially with remote teams, people working independently or in silos maybe might not know what's going on. And having that chance to connect with each other is good. But I think it becomes critical to understand how that's going to work. Is this really part of your standup? Do you have two adjoining things? Is it the work alignment and connection."
+    ],
+    [
+      78,
+      "00:38:02",
+      "Allan Stewart",
+      "And we're going to try and do both because if you aren't clear on how that works and which one you're doing, it can become very messy to the point where nobody really knows what it is is supposed to be going on. What's the goal here? Am I supposed to tell about what I did over the weekend? Or am I supposed to say what my blockers are? It just gets muddled if we're not clear about that. We want to make good use of our time. And if we're going to connect, everybody's going to be meeting up anyway, that there's definitely reason why you want to say, \"hey, yeah, while we're here, let's chat.\" Everybody kind of gathered around the water cooler, as it were."
+    ],
+    [
+      78,
+      "00:38:02",
+      "Allan Stewart",
+      "And as long as you set up some ground rules for that, like what you said earlier about here at the first five minutes, where everybody is just expected to shoot the breeze, and then the real start of the meeting happens. Setting those ground rules, definitely helpful. So, yeah, we've made it to the end of this topic and haven't mentioned yet Death by Meeting. That is a good book. I enjoy it. It definitely reflects the feelings that people often have about meetings. It is a way to at least put them to sleep, if not put them out of their misery. And that book has a ton of great ideas, especially at leadership levels of how you can make effective meetings. These objectives, how you structure and facilitate meetings, all add to that."
+    ],
+    [
+      78,
+      "00:38:02",
+      "Allan Stewart",
+      "So that when people have a meeting on their calendar, they understand why, what it is that they're going to, what they can expect out of it. They'll know how to participate effectively so that you can actually accomplish the goal that you intended to accomplish by calling the meeting in the first place."
     ]
   ]
 }
